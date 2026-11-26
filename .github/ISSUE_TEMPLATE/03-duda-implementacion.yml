@@ -1,0 +1,26 @@
+name: "❓ Duda Técnica de Implementación / Certificación"
+description: "¿Atascado con XMLDSig, el Set de Pruebas de 15 pasos, QR o Serie B? Pregunta aquí."
+title: "[Duda] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de publicar, revisa [`docs/12-errores-comunes-y-trampas-dgii.md`](https://github.com/RouxelDev/dgii-ecf-rd/blob/main/docs/12-errores-comunes-y-trampas-dgii.md) — ¡la mayoría de rechazos de firma y XSD ya están explicados ahí!
+        > **Recuerda:** No compartas tu archivo `.p12` real ni contraseñas.
+
+  - type: input
+    id: stack
+    attributes:
+      label: "Lenguaje / Framework que estás usando"
+      placeholder: "Ej: Node.js / TypeScript, C# .NET 8, Python 3.12, PHP Laravel, Java..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: "¿Qué estás intentando hacer y qué respuesta/error recibes?"
+      placeholder: "Pega aquí el error devuelto por la DGII o por `npm run validate-xsd` (con RNCs ficticios)..."
+    validations:
+      required: true

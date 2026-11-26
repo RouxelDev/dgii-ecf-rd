@@ -32,6 +32,16 @@
     "ai-skill"
   ],
   "license": "MIT",
+  "author": "RouxelDev <ecf@urbanstockpos.com> (https://github.com/RouxelDev)",
+  "homepage": "https://github.com/RouxelDev/dgii-ecf-rd#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RouxelDev/dgii-ecf-rd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RouxelDev/dgii-ecf-rd/issues",
+    "email": "soporte@urbanstockpos.com"
+  },
   "dependencies": {
     "@xmldom/xmldom": "^0.8.11",
     "libxml2-wasm": "^0.7.2",

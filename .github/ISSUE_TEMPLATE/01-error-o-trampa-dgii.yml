@@ -1,0 +1,46 @@
+name: "🚨 Reportar Trampa DGII / Corrección Técnica"
+description: "Documenta un rechazo no documentado de la DGII, diferencia entre ambientes o corrección en las guías/catálogos."
+title: "[DGII] "
+labels: ["documentation", "dgii-quirk"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por ayudar a documentar el comportamiento real de e-CF en RD! 🇩🇴
+        > **Importante:** Nunca pegues certificados `.p12`, contraseñas, tokens JWT vivos ni XMLs con datos privados reales de clientes. Enmascara cualquier RNC real con `131000002`.
+
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: "¿En qué ambiente de la DGII ocurre?"
+      options:
+        - "TESTECF (Pre-Certificación)"
+        - "CERTECF (Certificación)"
+        - "ECF (Producción)"
+        - "Todos los ambientes / Validación XSD local"
+        - "Documentación / Catálogo JSON-CSV"
+    validations:
+      required: true
+
+  - type: input
+    id: tipo_ecf
+    attributes:
+      label: "Tipo de Comprobante o Servicio afectado"
+      placeholder: "Ej: E31, RFCE (E32 < 250k), E34, ARECF, Semilla, QR..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "¿Qué dice el PDF oficial vs. qué pasa realmente en la DGII?"
+      description: "Explica el mensaje de error exacto devuelto por la DGII o el hallazgo técnico."
+      placeholder: "Ej: Al enviar un E44 sin RNCComprador en TESTECF..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solucion
+    attributes:
+      label: "Solución o regla exacta verificada (si ya la encontraste)"
+      placeholder: "Ej: Omitir la etiqueta completa <RNCComprador> en lugar de enviarla vacía..."

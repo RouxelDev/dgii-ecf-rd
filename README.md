@@ -5,14 +5,16 @@
 **El manual técnico abierto que le hacía falta al ecosistema de Facturación Electrónica de República Dominicana (Ley 32-23 & Decreto 587-24).**  
 Diseñado tanto para **desarrolladores humanos** como para **Agentes de IA** (*Antigravity, Claude Code, Cursor, Windsurf, Codex*).
 
+[![CI Validation](https://img.shields.io/github/actions/workflow/status/RouxelDev/dgii-ecf-rd/ci.yml?branch=main&style=for-the-badge&label=XSD%20%2B%20XMLDSig%20CI)](https://github.com/RouxelDev/dgii-ecf-rd/actions/workflows/ci.yml)
 [![DGII e-CF v1.0](https://img.shields.io/badge/DGII-e--CF%20v1.0-003876?style=for-the-badge)](https://dgii.gov.do)
 [![Ley 32-23](https://img.shields.io/badge/Marco%20Legal-Ley%2032--23%20%7C%20Dec.%20587--24-CE1126?style=for-the-badge)](docs/01-arquitectura-y-ambientes.md)
 [![15 XSD Oficiales](https://img.shields.io/badge/XSD%20Oficiales-15%20Esquemas-2E7D32?style=for-the-badge)](schemas/)
 [![16 XMLs Verificados](https://img.shields.io/badge/Ejemplos%20XML-16%2F16%20Validados-1565C0?style=for-the-badge)](examples/xml/)
 [![AI Skill Ready](https://img.shields.io/badge/AI%20Agent-Skill%20%2B%20llms.txt-7B1FA2?style=for-the-badge)](SKILL.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Bienvenidos-00897B?style=for-the-badge)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F9A825?style=for-the-badge)](LICENSE)
 
-[📚 Guías Técnicas](#-guías-técnicas-completas-12-capítulos) • [🤖 Usar como Skill de IA](#-úsalo-como-skill-para-tu-agente-de-ia) • [⚡ Herramientas CLI](#-herramientas-cli-incluidas) • [📦 Catálogos y XMLs](#-esquemas-xsd-catálogos-y-ejemplos-xml) • [🏢 Receptor B2B 24/7 Gestionado](#-no-quieres-montar-ni-mantener-un-receptor-b2b-247)
+[📚 Guías Técnicas](#-guías-técnicas-completas-12-capítulos) • [🤖 Usar como Skill de IA](#-úsalo-como-skill-para-tu-agente-de-ia) • [⚡ Herramientas CLI](#-herramientas-cli-incluidas) • [📦 Catálogos y XMLs](#-esquemas-xsd-catálogos-y-ejemplos-xml) • [🤝 Contribuir](#-cómo-contribuir-a-la-comunidad) • [🏢 Receptor B2B 24/7](#-no-quieres-montar-ni-mantener-un-receptor-b2b-247)
 
 </div>
 
@@ -114,6 +116,18 @@ npm run build
   - [`monedas-validas.json`](catalogs/monedas-validas.json): **17** códigos de moneda aceptados en `<OtraMoneda>`.
   - [`tipos-ecf-y-serie-b.json`](catalogs/tipos-ecf-y-serie-b.json) y [`formas-pago-y-codigos.json`](catalogs/formas-pago-y-codigos.json).
 - 📂 [**`examples/xml/`**](examples/xml/) — **16 XMLs firmados y validados** cubriendo todos los tipos: `semilla`, `e31`, `e32 > 250k`, `rfce 32 < 250k`, `e32 reemplazo Serie B (mod 4)`, `e33`, `e34`, `e41`, `e43`, `e44`, `e45`, `e46`, `e47`, `arecf`, `acecf` y `anecf`.
+- 📂 [**`examples/languages/`**](examples/languages/) — Espacio abierto para ejemplos verificados de la comunidad en **C# (.NET)**, **Python**, **PHP**, **Java** y **Go**.
+
+---
+
+## 🤝 Cómo Contribuir a la Comunidad
+
+¡Este proyecto está estructurado para recibir aportes de toda la comunidad tecnológica dominicana! Cada Pull Request ejecuta validación automática contra los 15 XSD oficiales mediante **GitHub Actions**.
+
+- 📖 Lee la [**Guía de Contribución (`CONTRIBUTING.md`)**](CONTRIBUTING.md) antes de enviar cambios.
+- 🌐 ¿Trabajas en **C# (.NET), Python, PHP, Java o Go**? Aporta un ejemplo de firma C14N o generación QR en [`examples/languages/`](examples/languages/README.md).
+- 🚨 ¿Descubriste una trampa o error nuevo de la DGII en `TESTECF` / `CERTECF` / `PROD`? Repórtalo con nuestra [plantilla de Issue](https://github.com/RouxelDev/dgii-ecf-rd/issues/new/choose).
+- 🛡️ Revisa nuestra [**Política de Seguridad (`SECURITY.md`)**](SECURITY.md) y el [**Código de Conducta (`CODE_OF_CONDUCT.md`)**](CODE_OF_CONDUCT.md). *(Recuerda: nunca subas archivos `.p12` reales ni datos fiscales privados).*
 
 ---
 

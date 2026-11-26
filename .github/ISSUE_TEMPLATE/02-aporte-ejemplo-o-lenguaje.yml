@@ -1,0 +1,29 @@
+name: "💡 Aportar Ejemplo XML o Integración en otro Lenguaje"
+description: "Propón un snippet de referencia (C#, Python, PHP, Java, Go), ejemplo XML nuevo o mejora para el Skill de IA."
+title: "[Aporte] "
+labels: ["enhancement", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Queremos que desarrolladores de todos los stacks en RD puedan integrarse sin fricción!
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: "¿Qué tipo de aporte quieres proponer o subir?"
+      options:
+        - "Ejemplo en otro lenguaje (C# .NET, Python, PHP, Java, Go, etc.)"
+        - "Nuevo caso de ejemplo XML validado contra XSD"
+        - "Mejora de herramienta CLI o catálogo"
+        - "Mejora de SKILL.md / llms.txt para Agentes de IA"
+    validations:
+      required: true
+
+  - type: textarea
+    id: detalle
+    attributes:
+      label: "Descripción de la propuesta"
+      placeholder: "Ej: Quiero aportar un ejemplo autocontenido en C# (.NET 8) usando SignedXml con XmlDsigC14NTransform y RSA-SHA256 que pasa validación DGII..."
+    validations:
+      required: true

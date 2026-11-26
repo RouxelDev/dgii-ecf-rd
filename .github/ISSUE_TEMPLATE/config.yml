@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📚 Revisar los 12 Capítulos Técnicos y las 19 Trampas DGII
+    url: https://github.com/RouxelDev/dgii-ecf-rd#gu%C3%ADas-t%C3%A9cnicas-completas-12-cap%C3%ADtulos
+    about: Consulta primero el índice de guías y errores comunes antes de abrir un ticket.
+  - name: ☁️ Receptor B2B 24/7 Gestionado (UrbanStock)
+    url: https://urbanstockpos.com
+    about: ¿Prefieres no montar ni mantener servidores propios para recibir e-CF 24/7? Conoce nuestra infraestructura gestionada o escribe a ecf@urbanstockpos.com.
+  - name: 🛡️ Reportar Vulnerabilidad de Seguridad en Privado
+    url: https://github.com/RouxelDev/dgii-ecf-rd/blob/main/SECURITY.md
+    about: No publiques fallos de seguridad ni certificados reales en Issues públicos; consulta SECURITY.md.
