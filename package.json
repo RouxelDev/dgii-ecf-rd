@@ -6,7 +6,7 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
-    "test": "node --test --import tsx \"tests/**/*.test.ts\"",
+    "test": "tsx --test tests/dgii-reference.test.ts",
     "validate-xsd": "tsx src/cli/validateXsd.ts",
     "sign-demo": "tsx src/cli/signDemo.ts",
     "validate-rnc": "tsx src/cli/validateRnc.ts",

@@ -125,7 +125,11 @@ export async function validateXmlAgainstDgiiXsd(
   const schemaFile = path.basename(schemaPath);
   const cleanXml = String(xml || "").replace(/^\uFEFF/, "").trim();
 
-  const { XmlDocument, XsdValidator } = await import("libxml2-wasm");
+  // Preserva import() ESM nativo incluso cuando TypeScript compila a CommonJS (compatible con Node 20, 22 y 24)
+  const nativeImport = new Function("specifier", "return import(specifier)") as (
+    specifier: string
+  ) => Promise<typeof import("libxml2-wasm")>;
+  const { XmlDocument, XsdValidator } = await nativeImport("libxml2-wasm");
   let schemaDoc: any;
   let xmlDoc: any;
   let validator: any;
