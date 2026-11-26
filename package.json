@@ -1,0 +1,50 @@
+{
+  "name": "dgii-ecf-rd",
+  "version": "1.0.0",
+  "description": "Guía técnica completa, Skill universal para Agentes de IA, 15 esquemas XSD oficiales, catálogos JSON/CSV, 16 XMLs verificados y herramientas CLI para Facturación Electrónica DGII (e-CF v1.0 / Ley 32-23) de República Dominicana.",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test --import tsx \"tests/**/*.test.ts\"",
+    "validate-xsd": "tsx src/cli/validateXsd.ts",
+    "sign-demo": "tsx src/cli/signDemo.ts",
+    "validate-rnc": "tsx src/cli/validateRnc.ts",
+    "probe-dgii": "tsx src/cli/probeDgii.ts"
+  },
+  "keywords": [
+    "dgii",
+    "ecf",
+    "e-cf",
+    "e-ncf",
+    "facturacion-electronica",
+    "republica-dominicana",
+    "dominican-republic",
+    "xmldsig",
+    "c14n",
+    "xsd",
+    "rfce",
+    "arecf",
+    "acecf",
+    "anecf",
+    "ley-32-23",
+    "decreto-587-24",
+    "ai-skill"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.8.11",
+    "libxml2-wasm": "^0.7.2",
+    "node-forge": "^1.3.1",
+    "xml-crypto": "^6.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/node-forge": "^1.3.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

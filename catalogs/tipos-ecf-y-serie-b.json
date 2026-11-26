@@ -1,0 +1,148 @@
+{
+  "source": "DGII Formato Comprobante Fiscal Electrónico (e-CF) V1.0 & Instructivo de Contingencia",
+  "tiposEcf": [
+    {
+      "codigo": "31",
+      "prefijo": "E31",
+      "nombre": "Factura de Crédito Fiscal Electrónica",
+      "exigeRncComprador": true,
+      "exigeRazonSocialComprador": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "permiteRetencion": false,
+      "b2bObligatorioSiReceptorElectronico": true,
+      "usoPrincipal": "Ventas entre contribuyentes (B2B) que sustentan crédito fiscal ITBIS o costos/gastos."
+    },
+    {
+      "codigo": "32",
+      "prefijo": "E32",
+      "nombre": "Factura de Consumo Electrónica",
+      "exigeRncComprador": false,
+      "exigeRncCompradorSiMontoMayorIgual": 250000,
+      "exigeVencimientoSecuencia": false,
+      "soportaRfce": true,
+      "umbralRfceDop": 250000,
+      "b2bObligatorioSiReceptorElectronico": false,
+      "usoPrincipal": "Ventas a consumidor final (B2C). Menores a RD$250,000 envían RFCE a DGII salvo reemplazo Serie B CodigoModificacion=4."
+    },
+    {
+      "codigo": "33",
+      "prefijo": "E33",
+      "nombre": "Nota de Débito Electrónica",
+      "exigeRncComprador": false,
+      "exigeRncCompradorSegunReferenciado": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "b2bObligatorioSiReceptorElectronico": true,
+      "usoPrincipal": "Aumentar el valor de un comprobante previo (cargos adicionales, fletes posteriores, ajustes)."
+    },
+    {
+      "codigo": "34",
+      "prefijo": "E34",
+      "nombre": "Nota de Crédito Electrónica",
+      "exigeRncComprador": false,
+      "exigeVencimientoSecuencia": false,
+      "soportaRfce": false,
+      "regla30DiasItbis": "Si la devolución/anulación ocurre > 30 días desde FechaEmision original (y CodigoModificacion != 2), IndicadorNotaCredito=1 y NO devuelve ITBIS.",
+      "b2bObligatorioSiReceptorElectronico": true,
+      "usoPrincipal": "Anulación total, corrección de montos, descuentos posteriores o devolución de mercancía."
+    },
+    {
+      "codigo": "41",
+      "prefijo": "E41",
+      "nombre": "Comprobante Electrónico de Compras",
+      "exigeRncComprador": true,
+      "exigeRazonSocialComprador": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "permiteRetencion": true,
+      "notaCompradorEmisor": "El emisor se auto-emite por compras a personas físicas/informales o proveedores no obligados; en RNCComprador suele figurar el del vendedor/emisor según esquema y requiere retención ITBIS/ISR aplicable.",
+      "usoPrincipal": "Registro fiscal de compras de bienes o servicios a proveedores no facturadores (informales)."
+    },
+    {
+      "codigo": "43",
+      "prefijo": "E43",
+      "nombre": "Comprobante Electrónico para Gastos Menores",
+      "exigeRncComprador": false,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "itbisPermitido": false,
+      "usoPrincipal": "Gastos menores sin NCF (peajes, transporte informal, consumos menores en ruta); siempre exento (IndicadorFacturacion=4)."
+    },
+    {
+      "codigo": "44",
+      "prefijo": "E44",
+      "nombre": "Comprobante Electrónico para Regímenes Especiales",
+      "exigeRncComprador": false,
+      "exigeRazonSocialComprador": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "itbisPermitido": false,
+      "b2bObligatorioSiReceptorElectronico": true,
+      "usoPrincipal": "Operaciones exentas de ITBIS/ISC con zonas francas, leyes de incentivo o regímenes especiales (RNCComprador opcional en XSD v1.0, RazonSocialComprador obligatorio)."
+    },
+    {
+      "codigo": "45",
+      "prefijo": "E45",
+      "nombre": "Comprobante Electrónico Gubernamental",
+      "exigeRncComprador": true,
+      "exigeRazonSocialComprador": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "b2bObligatorioSiReceptorElectronico": true,
+      "usoPrincipal": "Ventas de bienes o servicios al Estado, ministerios e instituciones gubernamentales."
+    },
+    {
+      "codigo": "46",
+      "prefijo": "E46",
+      "nombre": "Comprobante Electrónico para Exportaciones",
+      "exigeRncComprador": false,
+      "exigeRazonSocialComprador": true,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "tasaCeroObligatoria": "Items gravados deben llevar IndicadorFacturacion=3 (ITBIS 0%), NO 4 (Exento).",
+      "usoPrincipal": "Exportaciones de bienes fuera del territorio aduanero dominicano."
+    },
+    {
+      "codigo": "47",
+      "prefijo": "E47",
+      "nombre": "Comprobante Electrónico para Pagos al Exterior",
+      "exigeRncComprador": false,
+      "exigeVencimientoSecuencia": true,
+      "soportaRfce": false,
+      "permiteRetencionIsr": true,
+      "notaTipoServicio": "IndicadorBienoServicio debe ser '2' (Servicio) e IndicadorFacturacion '4' (Exento).",
+      "usoPrincipal": "Pagos por servicios recibidos desde el extranjero sujetos a retención de ISR (Art. 305 Código Tributario)."
+    }
+  ],
+  "contingenciaSerieB": [
+    {
+      "codigo": "B01",
+      "equivalenteEcf": "31",
+      "nombre": "Factura de Crédito Fiscal (Contingencia Modo 2)",
+      "exigeVencimientoSecuencia": true,
+      "reemplazoPostContingencia": "Emite E31 con CodigoModificacion=4 (máx. 30 días), sin entrega B2B al comprador."
+    },
+    {
+      "codigo": "B02",
+      "equivalenteEcf": "32",
+      "nombre": "Factura de Consumo (Contingencia Modo 2)",
+      "exigeVencimientoSecuencia": false,
+      "reemplazoPostContingencia": "Emite <ECF> E32 completo (NUNCA <RFCE>, incluso < RD$250,000) con CodigoModificacion=4 y sin entrega B2B."
+    },
+    {
+      "codigo": "B14",
+      "equivalenteEcf": "44",
+      "nombre": "Comprobante para Regímenes Especiales (Contingencia Modo 2)",
+      "exigeVencimientoSecuencia": true,
+      "reemplazoPostContingencia": "Emite E44 con CodigoModificacion=4 (máx. 30 días), sin entrega B2B al comprador."
+    },
+    {
+      "codigo": "B15",
+      "equivalenteEcf": "45",
+      "nombre": "Comprobante Gubernamental (Contingencia Modo 2)",
+      "exigeVencimientoSecuencia": true,
+      "reemplazoPostContingencia": "Emite E45 con CodigoModificacion=4 (máx. 30 días), sin entrega B2B al comprador."
+    }
+  ]
+}

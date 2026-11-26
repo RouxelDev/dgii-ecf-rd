@@ -1,0 +1,44 @@
+# dgii-ecf-rd — DGII e-CF República Dominicana (Referencia Técnica + AI Skill)
+
+> Base de conocimiento técnica completa, esquemas XSD v1.0 oficiales, catálogos JSON/CSV, 16 ejemplos XML firmados y validados, utilidades TypeScript y Skill universal para implementar Facturación Electrónica de la DGII (República Dominicana, Ley 32-23 & Decreto 587-24).
+
+## AI Skill & Entry Points
+- [SKILL.md](SKILL.md): Instrucciones, reglas de oro inquebrantables y runbooks para agentes de IA (Antigravity, Claude Code, Cursor, Windsurf, Codex).
+- [AGENTS.md](AGENTS.md): Mapa de navegación rápida de repositorio para asistentes de código.
+- [README.md](README.md): Portada principal, arquitectura visual, CLIs y servicio B2B gestionado (UrbanStock).
+
+## Guías Técnicas (`docs/`)
+- [docs/01-arquitectura-y-ambientes.md](docs/01-arquitectura-y-ambientes.md): Ambientes TESTECF/CERTECF/PROD, capacidades reales de CERTECF, endpoints y `statusecf`.
+- [docs/02-autenticacion-semilla-y-xmldsig.md](docs/02-autenticacion-semilla-y-xmldsig.md): Semilla, XMLDSig C14N inclusivo sin bugs DOM, `.p12` por módulo RSA y delegados Cédula 11 dígitos.
+- [docs/03-tipos-ecf-y-reglas-fiscales.md](docs/03-tipos-ecf-y-reglas-fiscales.md): Reglas fiscales E31–E47, ITBIS INCLUSIVE, E46 tasa cero 3, E44, E47, E34 > 30d, retenciones e ISC.
+- [docs/04-rfce-consumo-menor-250k.md](docs/04-rfce-consumo-menor-250k.md): Resumen Factura Consumo (< RD$250k), `ConsultaTimbreFC` y cuándo emitir `<ECF>` completo.
+- [docs/05-receptor-b2b-arecf-acecf.md](docs/05-receptor-b2b-arecf-acecf.md): Endpoints B2B `/fe/...`, acuses ARECF (0/1, motivos 1–4), ACECF, interoperabilidad y B2B gestionado.
+- [docs/06-contingencia-modos-1-2-3-y-serie-b.md](docs/06-contingencia-modos-1-2-3-y-serie-b.md): Contingencia Modos 1 (<72h), 2 (Serie B 15d + reemplazo 30d mod 4) y 3 (Outbox 5xx).
+- [docs/07-anulaciones-e34-anecf-y-cambios-pos.md](docs/07-anulaciones-e34-anecf-y-cambios-pos.md): E34 vs ANECF, regla de 30 días, retención parcial/total y cambios POS (`FormaPago 7`).
+- [docs/08-representacion-impresa-y-qr.md](docs/08-representacion-impresa-y-qr.md): URL QR exacta (`FechaFirma` con `:` literal), PDF multipágina, Carta 20mm, térmica 80mm/58mm y leyendas.
+- [docs/09-certificacion-15-pasos-y-set-pruebas.md](docs/09-certificacion-15-pasos-y-set-pruebas.md): Proceso 15 pasos, Set de 25 casos, Proveedor Certificado (11 RI) y checklist pre-PROD.
+- [docs/10-reportes-606-607-608-y-padron-rnc.md](docs/10-reportes-606-607-608-y-padron-rnc.md): Validación local RNC Mod11 + Cédula Luhn, formatos 606/607/608 y padrón RNC DGII.
+- [docs/11-puente-ip-dominicana-y-arquitectura-cloud.md](docs/11-puente-ip-dominicana-y-arquitectura-cloud.md): Puente cooperativo `.exe`/`.apk` para bypass Geo-IP VPS sin exponer `.p12`.
+- [docs/12-errores-comunes-y-trampas-dgii.md](docs/12-errores-comunes-y-trampas-dgii.md): 19 trampas reales DGII documentadas con solución exacta (incluyendo quirks de los 3 XSD oficiales).
+
+## Código Fuente y CLIs (`src/`)
+- [src/xmlSigner.ts](src/xmlSigner.ts): Firma XMLDSig W3C C14N, verificación, extracción `CodigoSeguridad` y lectura `.p12`.
+- [src/xsdValidator.ts](src/xsdValidator.ts): Validador estricto `libxml2-wasm` con normalización en memoria de los 3 quirks XSD DGII.
+- [src/rncValidator.ts](src/rncValidator.ts): Validación matemática RNC (Módulo 11 DGII) y Cédula (Luhn JCE).
+- [src/qrBuilder.ts](src/qrBuilder.ts): Generador oficial de URL `ConsultaTimbre` y `ConsultaTimbreFC`.
+- [src/cli/validateXsd.ts](src/cli/validateXsd.ts): CLI `npm run validate-xsd -- <archivo.xml>`
+- [src/cli/signDemo.ts](src/cli/signDemo.ts): CLI `npm run sign-demo`
+- [src/cli/validateRnc.ts](src/cli/validateRnc.ts): CLI `npm run validate-rnc -- <rnc>`
+- [src/cli/probeDgii.ts](src/cli/probeDgii.ts): CLI `npm run probe-dgii`
+
+## Catálogos Oficiales (`catalogs/`)
+- [catalogs/tabla3-provincias-municipios.json](catalogs/tabla3-provincias-municipios.json): 582 códigos oficiales Provincia/Municipio/DM (también en `.csv`).
+- [catalogs/unidades-medida.json](catalogs/unidades-medida.json): 62 unidades oficiales `UnidadMedidaType`.
+- [catalogs/monedas-validas.json](catalogs/monedas-validas.json): 17 códigos oficiales de moneda en `OtraMoneda`.
+- [catalogs/tipos-ecf-y-serie-b.json](catalogs/tipos-ecf-y-serie-b.json): Matriz de los 10 e-CF (`E31`–`E47`) y 4 Serie B (`B01`/`B02`/`B14`/`B15`).
+- [catalogs/formas-pago-y-codigos.json](catalogs/formas-pago-y-codigos.json): Códigos de forma de pago, tipo pago, indicadores de facturación, modificación, ARECF y ACECF.
+
+## Esquemas XSD (`schemas/`) y Ejemplos (`examples/`)
+- `schemas/`: Los 15 archivos XSD oficiales DGII v1.0 sin modificar.
+- `examples/xml/`: 16 XMLs firmados y validados contra XSD (`semilla`, `e31`, `e32 >250k`, `rfce 32`, `e32 mod4 Serie B`, `e33`, `e34`, `e41`, `e43`, `e44`, `e45`, `e46`, `e47`, `arecf`, `acecf`, `anecf`).
+- [examples/code/quickstart-sign-and-validate.ts](examples/code/quickstart-sign-and-validate.ts): Ejemplo TypeScript autocontenido.

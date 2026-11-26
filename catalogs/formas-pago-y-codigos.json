@@ -1,0 +1,46 @@
+{
+  "source": "DGII XSD v1.0 & Formatos Oficiales e-CF / ARECF / ACECF",
+  "indicadorFacturacion": [
+    { "codigo": "0", "descripcion": "No Facturable (cobros por cuenta de terceros, avances, partidas informativas)" },
+    { "codigo": "1", "descripcion": "ITBIS Tasa 1 (18%)" },
+    { "codigo": "2", "descripcion": "ITBIS Tasa 2 (16%)" },
+    { "codigo": "3", "descripcion": "ITBIS Tasa 3 (0% — Obligatorio para bienes gravados en E46 Exportaciones)" },
+    { "codigo": "4", "descripcion": "Exento de ITBIS (artículos exentos, E43, E44, E47, o E34 > 30 días)" }
+  ],
+  "tipoPago": [
+    { "codigo": "1", "descripcion": "Contado" },
+    { "codigo": "2", "descripcion": "Crédito (normalmente acompañado de FechaLimitePago)" },
+    { "codigo": "3", "descripcion": "Gratuito (no admitido en TipoeCF 31)" }
+  ],
+  "formaPago": [
+    { "codigo": "1", "descripcion": "Efectivo" },
+    { "codigo": "2", "descripcion": "Cheque / Transferencia / Depósito" },
+    { "codigo": "3", "descripcion": "Tarjeta de Débito / Crédito" },
+    { "codigo": "4", "descripcion": "Venta a Crédito" },
+    { "codigo": "5", "descripcion": "Bonos o Certificados de Regalo (solo TipoeCF 32)" },
+    { "codigo": "6", "descripcion": "Permuta" },
+    { "codigo": "7", "descripcion": "Nota de Crédito" },
+    { "codigo": "8", "descripcion": "Otras Formas de Pago" }
+  ],
+  "codigoModificacion": [
+    { "codigo": "1", "descripcion": "Anula el NCF modificado (anulación total)" },
+    { "codigo": "2", "descripcion": "Corrige texto del comprobante modificado" },
+    { "codigo": "3", "descripcion": "Corrige montos del NCF modificado (devolución parcial o ajuste de monto)" },
+    { "codigo": "4", "descripcion": "Reemplazo NCF emitido en contingencia (Serie B -> e-CF dentro de 30 días, sin entrega B2B)" },
+    { "codigo": "5", "descripcion": "Referencia factura de consumo electrónica (nota de crédito referenciando consumo < 250k)" }
+  ],
+  "arecfEstado": [
+    { "codigo": "0", "descripcion": "e-CF Recibido" },
+    { "codigo": "1", "descripcion": "e-CF No Recibido (exige CodigoMotivoNoRecibido)" }
+  ],
+  "arecfCodigoMotivoNoRecibido": [
+    { "codigo": "1", "descripcion": "Error de Especificación" },
+    { "codigo": "2", "descripcion": "Error de Firma Digital" },
+    { "codigo": "3", "descripcion": "Envío Duplicado" },
+    { "codigo": "4", "descripcion": "RNC Comprador no Corresponde" }
+  ],
+  "acecfEstado": [
+    { "codigo": "1", "descripcion": "Aprobado Comercialmente" },
+    { "codigo": "2", "descripcion": "Rechazado Comercialmente (exige DetalleMotivoRechazo)" }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "total": 17,
+  "note": "DOP es la moneda base por defecto sin requerir bloque OtraMoneda.",
+  "items": [
+    {
+      "code": "BRL",
+      "name": "Real brasileño"
+    },
+    {
+      "code": "CAD",
+      "name": "Dólar canadiense"
+    },
+    {
+      "code": "CHF",
+      "name": "Franco suizo"
+    },
+    {
+      "code": "CHY",
+      "name": "Yuan chino (código DGII)"
+    },
+    {
+      "code": "XDR",
+      "name": "Derechos especiales de giro (FMI)"
+    },
+    {
+      "code": "DKK",
+      "name": "Corona danesa"
+    },
+    {
+      "code": "EUR",
+      "name": "Euro"
+    },
+    {
+      "code": "GBP",
+      "name": "Libra esterlina"
+    },
+    {
+      "code": "JPY",
+      "name": "Yen japonés"
+    },
+    {
+      "code": "NOK",
+      "name": "Corona noruega"
+    },
+    {
+      "code": "SCP",
+      "name": "Libra escocesa (código DGII)"
+    },
+    {
+      "code": "SEK",
+      "name": "Corona sueca"
+    },
+    {
+      "code": "USD",
+      "name": "Dólar estadounidense"
+    },
+    {
+      "code": "VEF",
+      "name": "Bolívar venezolano (código DGII)"
+    },
+    {
+      "code": "HTG",
+      "name": "Gourde haitiano"
+    },
+    {
+      "code": "MXN",
+      "name": "Peso mexicano"
+    },
+    {
+      "code": "COP",
+      "name": "Peso colombiano"
+    }
+  ]
+}

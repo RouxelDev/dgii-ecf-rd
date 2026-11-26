@@ -1,0 +1,2334 @@
+{
+  "total": 582,
+  "source": "DGII Tabla III ProvinciaMunicipioType (e-CF v1.0)",
+  "items": [
+    {
+      "code": "010000",
+      "label": "Distrito Nacional"
+    },
+    {
+      "code": "010100",
+      "label": "Municipio Santo Domingo de Guzmán"
+    },
+    {
+      "code": "010101",
+      "label": "Santo Domingo de Guzmán (D. M.)"
+    },
+    {
+      "code": "020000",
+      "label": "Provincia Azua"
+    },
+    {
+      "code": "020100",
+      "label": "Municipio Azua"
+    },
+    {
+      "code": "020101",
+      "label": "Azua (D. M.)"
+    },
+    {
+      "code": "020102",
+      "label": "Barro Arriba (D. M.)"
+    },
+    {
+      "code": "020103",
+      "label": "Las Barías-la Estancia (D. M.)"
+    },
+    {
+      "code": "020104",
+      "label": "Los Jovillos (D. M.)"
+    },
+    {
+      "code": "020105",
+      "label": "Puerto Viejo (D. M.)"
+    },
+    {
+      "code": "020106",
+      "label": "Barreras (D. M.)"
+    },
+    {
+      "code": "020107",
+      "label": "Doña Emma Balaguer Viuda Vallejo (D. M.)"
+    },
+    {
+      "code": "020108",
+      "label": "Clavellina (D. M.)"
+    },
+    {
+      "code": "020109",
+      "label": "Las Lomas (D. M.)"
+    },
+    {
+      "code": "020200",
+      "label": "Municipio las Charcas"
+    },
+    {
+      "code": "020201",
+      "label": "Las Charcas (D. M.)"
+    },
+    {
+      "code": "020202",
+      "label": "Palmar de Ocoa (D. M.)"
+    },
+    {
+      "code": "020300",
+      "label": "Municipio las Yayas de Viajama"
+    },
+    {
+      "code": "020301",
+      "label": "Las Yayas de Viajama (D. M.)"
+    },
+    {
+      "code": "020302",
+      "label": "Villarpando (D. M.)"
+    },
+    {
+      "code": "020303",
+      "label": "Hato Nuevo Cortés (D. M.)"
+    },
+    {
+      "code": "020400",
+      "label": "Municipio Padre las Casas"
+    },
+    {
+      "code": "020401",
+      "label": "Padre las Casas (D. M.)"
+    },
+    {
+      "code": "020402",
+      "label": "Las Lagunas (D. M.)"
+    },
+    {
+      "code": "020403",
+      "label": "La Siembra (D. M.)"
+    },
+    {
+      "code": "020404",
+      "label": "Monte Bonito (D. M.)"
+    },
+    {
+      "code": "020405",
+      "label": "Los Fríos (D. M.)"
+    },
+    {
+      "code": "020500",
+      "label": "Municipio Peralta"
+    },
+    {
+      "code": "020501",
+      "label": "Peralta (D. M.)"
+    },
+    {
+      "code": "020600",
+      "label": "Municipio Sabana Yegua"
+    },
+    {
+      "code": "020601",
+      "label": "Sabana Yegua (D. M.)"
+    },
+    {
+      "code": "020602",
+      "label": "Proyecto 4 (D. M.)"
+    },
+    {
+      "code": "020603",
+      "label": "Ganadero (D. M.)"
+    },
+    {
+      "code": "020604",
+      "label": "Proyecto 2-C (D. M.)"
+    },
+    {
+      "code": "020700",
+      "label": "Municipio Pueblo Viejo"
+    },
+    {
+      "code": "020701",
+      "label": "Pueblo Viejo (D. M.)"
+    },
+    {
+      "code": "020702",
+      "label": "El Rosario (D. M.)"
+    },
+    {
+      "code": "020800",
+      "label": "Municipio Tábara Arriba"
+    },
+    {
+      "code": "020801",
+      "label": "Tábara Arriba (D. M.)"
+    },
+    {
+      "code": "020802",
+      "label": "Tábara Abajo (D. M.)"
+    },
+    {
+      "code": "020803",
+      "label": "Amiama Gómez (D. M.)"
+    },
+    {
+      "code": "020804",
+      "label": "Los Toros (D. M.)"
+    },
+    {
+      "code": "020900",
+      "label": "Municipio Guayabal"
+    },
+    {
+      "code": "020901",
+      "label": "Guayabal (D. M.)"
+    },
+    {
+      "code": "021000",
+      "label": "Municipio Estebanía"
+    },
+    {
+      "code": "021001",
+      "label": "Estebanía (D. M.)"
+    },
+    {
+      "code": "030000",
+      "label": "Provincia Bahoruco"
+    },
+    {
+      "code": "030001",
+      "label": "Municipio Neiba"
+    },
+    {
+      "code": "030101",
+      "label": "Neiba (D. M.)"
+    },
+    {
+      "code": "030102",
+      "label": "El Palmar (D. M.)"
+    },
+    {
+      "code": "030200",
+      "label": "Municipio Galván"
+    },
+    {
+      "code": "030201",
+      "label": "Galván (D. M.)"
+    },
+    {
+      "code": "030202",
+      "label": "El Salado (D. M.)"
+    },
+    {
+      "code": "030300",
+      "label": "Municipio Tamayo"
+    },
+    {
+      "code": "030301",
+      "label": "Tamayo (D. M.)"
+    },
+    {
+      "code": "030302",
+      "label": "Uvilla (D. M.)"
+    },
+    {
+      "code": "030303",
+      "label": "Santana (D. M.)"
+    },
+    {
+      "code": "030304",
+      "label": "Monserrate (montserrat) (D. M.)"
+    },
+    {
+      "code": "030305",
+      "label": "Cabeza de Toro (D. M.)"
+    },
+    {
+      "code": "030306",
+      "label": "Mena (D. M.)"
+    },
+    {
+      "code": "030307",
+      "label": "Santa Bárbara el 6 (D. M.)"
+    },
+    {
+      "code": "030400",
+      "label": "Municipio Villa Jaragua"
+    },
+    {
+      "code": "030401",
+      "label": "Villa Jaragua (D. M.)"
+    },
+    {
+      "code": "030500",
+      "label": "Municipio los Ríos"
+    },
+    {
+      "code": "030501",
+      "label": "Los Ríos (D. M.)"
+    },
+    {
+      "code": "030502",
+      "label": "Las Clavellinas (D. M.)"
+    },
+    {
+      "code": "040000",
+      "label": "Provincia Barahona"
+    },
+    {
+      "code": "040100",
+      "label": "Municipio Barahona"
+    },
+    {
+      "code": "040101",
+      "label": "Barahona (D. M.)"
+    },
+    {
+      "code": "040102",
+      "label": "El Cachón (D. M.)"
+    },
+    {
+      "code": "040103",
+      "label": "La Guázara (D. M.)"
+    },
+    {
+      "code": "040104",
+      "label": "Villa Central (D. M.)"
+    },
+    {
+      "code": "040200",
+      "label": "Municipio Cabral"
+    },
+    {
+      "code": "040201",
+      "label": "Cabral (D. M.)"
+    },
+    {
+      "code": "040300",
+      "label": "Municipio Enriquillo"
+    },
+    {
+      "code": "040301",
+      "label": "Enriquillo (D. M.)"
+    },
+    {
+      "code": "040302",
+      "label": "Arroyo Dulce (D. M.)"
+    },
+    {
+      "code": "040400",
+      "label": "Municipio Paraíso"
+    },
+    {
+      "code": "040401",
+      "label": "Paraíso (D. M.)"
+    },
+    {
+      "code": "040402",
+      "label": "Los Patos (D. M.)"
+    },
+    {
+      "code": "040500",
+      "label": "Municipio Vicente Noble"
+    },
+    {
+      "code": "040501",
+      "label": "Vicente Noble (D. M.)"
+    },
+    {
+      "code": "040502",
+      "label": "Canoa (D. M.)"
+    },
+    {
+      "code": "040503",
+      "label": "Quita Coraza (D. M.)"
+    },
+    {
+      "code": "040504",
+      "label": "Fondo Negro (D. M.)"
+    },
+    {
+      "code": "040600",
+      "label": "Municipio el Peñón"
+    },
+    {
+      "code": "040601",
+      "label": "El Peñón (D. M.)"
+    },
+    {
+      "code": "040700",
+      "label": "Municipio la Ciénaga"
+    },
+    {
+      "code": "040701",
+      "label": "La Ciénaga (D. M.)"
+    },
+    {
+      "code": "040702",
+      "label": "Bahoruco (D. M.)"
+    },
+    {
+      "code": "040800",
+      "label": "Municipio Fundación"
+    },
+    {
+      "code": "040801",
+      "label": "Fundación (D. M.)"
+    },
+    {
+      "code": "040802",
+      "label": "Pescadería (D. M.)"
+    },
+    {
+      "code": "040900",
+      "label": "Municipio las Salinas"
+    },
+    {
+      "code": "040901",
+      "label": "Las Salinas (D. M.)"
+    },
+    {
+      "code": "041000",
+      "label": "Municipio Polo"
+    },
+    {
+      "code": "041001",
+      "label": "Polo (D. M.)"
+    },
+    {
+      "code": "041100",
+      "label": "Municipio Jaquimeyes"
+    },
+    {
+      "code": "041101",
+      "label": "Jaquimeyes (D. M.)"
+    },
+    {
+      "code": "041102",
+      "label": "Palo Alto (D. M.)"
+    },
+    {
+      "code": "050000",
+      "label": "Provincia Dajabón"
+    },
+    {
+      "code": "050100",
+      "label": "Municipio Dajabón"
+    },
+    {
+      "code": "050101",
+      "label": "Dajabón (D. M.)"
+    },
+    {
+      "code": "050102",
+      "label": "Cañongo (D. M.)"
+    },
+    {
+      "code": "050200",
+      "label": "Municipio Loma de Cabrera"
+    },
+    {
+      "code": "050201",
+      "label": "Loma de Cabrera (D. M.)"
+    },
+    {
+      "code": "050202",
+      "label": "Capotillo (D. M.)"
+    },
+    {
+      "code": "050203",
+      "label": "Santiago de la Cruz (D. M.)"
+    },
+    {
+      "code": "050300",
+      "label": "Municipio Partido"
+    },
+    {
+      "code": "050301",
+      "label": "Partido (D. M.)"
+    },
+    {
+      "code": "050400",
+      "label": "Municipio Restauración"
+    },
+    {
+      "code": "050401",
+      "label": "Restauración (D. M.)"
+    },
+    {
+      "code": "050500",
+      "label": "Municipio el Pino"
+    },
+    {
+      "code": "050501",
+      "label": "El Pino (D. M.)"
+    },
+    {
+      "code": "050502",
+      "label": "Manuel Bueno (D. M.)"
+    },
+    {
+      "code": "060000",
+      "label": "Provincia Duarte"
+    },
+    {
+      "code": "060100",
+      "label": "Municipio San Francisco de Macorís"
+    },
+    {
+      "code": "060101",
+      "label": "San Francisco de Macorís (D. M.)"
+    },
+    {
+      "code": "060102",
+      "label": "La Peña (D. M.)"
+    },
+    {
+      "code": "060103",
+      "label": "Cenoví (D. M.)"
+    },
+    {
+      "code": "060104",
+      "label": "Jaya (D. M.)"
+    },
+    {
+      "code": "060105",
+      "label": "Presidente Don Antonio Guzmán Fernández (D. M.)"
+    },
+    {
+      "code": "060200",
+      "label": "Municipio Arenoso"
+    },
+    {
+      "code": "060201",
+      "label": "Arenoso (D. M.)"
+    },
+    {
+      "code": "060202",
+      "label": "Las Coles (D. M.)"
+    },
+    {
+      "code": "060203",
+      "label": "El Aguacate (D. M.)"
+    },
+    {
+      "code": "060300",
+      "label": "Municipio Castillo"
+    },
+    {
+      "code": "060301",
+      "label": "Castillo (D. M.)"
+    },
+    {
+      "code": "060400",
+      "label": "Municipio Pimentel"
+    },
+    {
+      "code": "060401",
+      "label": "Pimentel (D. M.)"
+    },
+    {
+      "code": "060500",
+      "label": "Municipio Villa Riva"
+    },
+    {
+      "code": "060501",
+      "label": "Villa Riva (D. M.)"
+    },
+    {
+      "code": "060502",
+      "label": "Agua Santa del Yuna (D. M.)"
+    },
+    {
+      "code": "060503",
+      "label": "Cristo Rey de Guaraguao (D. M.)"
+    },
+    {
+      "code": "060504",
+      "label": "Las Taranas (D. M.)"
+    },
+    {
+      "code": "060505",
+      "label": "Barraquito (D. M.)"
+    },
+    {
+      "code": "060600",
+      "label": "Municipio las Guáranas"
+    },
+    {
+      "code": "060601",
+      "label": "Las Guáranas (D. M.)"
+    },
+    {
+      "code": "060700",
+      "label": "Municipio Eugenio María de Hostos"
+    },
+    {
+      "code": "060701",
+      "label": "Eugenio María de Hostos (D. M.)"
+    },
+    {
+      "code": "060702",
+      "label": "Sabana Grande (D. M.)"
+    },
+    {
+      "code": "070000",
+      "label": "Provincia Elías Piña"
+    },
+    {
+      "code": "070100",
+      "label": "Municipio Comendador"
+    },
+    {
+      "code": "070101",
+      "label": "Comendador (D. M.)"
+    },
+    {
+      "code": "070102",
+      "label": "Sabana Larga (D. M.)"
+    },
+    {
+      "code": "070103",
+      "label": "Guayabo (D. M.)"
+    },
+    {
+      "code": "070200",
+      "label": "Municipio Bánica"
+    },
+    {
+      "code": "070201",
+      "label": "Bánica (D. M.)"
+    },
+    {
+      "code": "070202",
+      "label": "Sabana Cruz (D. M.)"
+    },
+    {
+      "code": "070203",
+      "label": "Sabana Higüero (D. M.)"
+    },
+    {
+      "code": "070300",
+      "label": "Municipio el Llano"
+    },
+    {
+      "code": "070301",
+      "label": "El Llano (D. M.)"
+    },
+    {
+      "code": "070302",
+      "label": "Guanito (D. M.)"
+    },
+    {
+      "code": "070400",
+      "label": "Municipio Hondo Valle"
+    },
+    {
+      "code": "070401",
+      "label": "Hondo Valle (D. M.)"
+    },
+    {
+      "code": "070402",
+      "label": "Rancho de la Guardia (D. M.)"
+    },
+    {
+      "code": "070500",
+      "label": "Municipio Pedro Santana"
+    },
+    {
+      "code": "070501",
+      "label": "Pedro Santana (D. M.)"
+    },
+    {
+      "code": "070502",
+      "label": "Río Limpio (D. M.)"
+    },
+    {
+      "code": "070600",
+      "label": "Municipio Juan Santiago"
+    },
+    {
+      "code": "070601",
+      "label": "Juan Santiago (D. M.)"
+    },
+    {
+      "code": "080000",
+      "label": "Provincia el Seibo"
+    },
+    {
+      "code": "080100",
+      "label": "Municipio el Seibo"
+    },
+    {
+      "code": "080101",
+      "label": "El Seibo (D. M.)"
+    },
+    {
+      "code": "080102",
+      "label": "Pedro Sánchez (D. M.)"
+    },
+    {
+      "code": "080103",
+      "label": "San Francisco-Vicentillo (D. M.)"
+    },
+    {
+      "code": "080104",
+      "label": "Santa Lucía (D. M.)"
+    },
+    {
+      "code": "080200",
+      "label": "Municipio Miches"
+    },
+    {
+      "code": "080201",
+      "label": "Miches (D. M.)"
+    },
+    {
+      "code": "080202",
+      "label": "El Cedro (D. M.)"
+    },
+    {
+      "code": "080203",
+      "label": "La Gina (D. M.)"
+    },
+    {
+      "code": "090000",
+      "label": "Provincia Espaillat"
+    },
+    {
+      "code": "090100",
+      "label": "Municipio Moca"
+    },
+    {
+      "code": "090101",
+      "label": "Moca (D. M.)"
+    },
+    {
+      "code": "090102",
+      "label": "José Contreras (D. M.)"
+    },
+    {
+      "code": "090103",
+      "label": "San Víctor (D. M.)"
+    },
+    {
+      "code": "090104",
+      "label": "Juan López (D. M.)"
+    },
+    {
+      "code": "090105",
+      "label": "Las Lagunas (D. M.)"
+    },
+    {
+      "code": "090106",
+      "label": "Canca la Reyna (D. M.)"
+    },
+    {
+      "code": "090107",
+      "label": "El Higüerito (D. M.)"
+    },
+    {
+      "code": "090108",
+      "label": "Monte de la Jagua (D. M.)"
+    },
+    {
+      "code": "090109",
+      "label": "La Ortega (D. M.)"
+    },
+    {
+      "code": "090200",
+      "label": "Municipio Cayetano Germosén"
+    },
+    {
+      "code": "090201",
+      "label": "Cayetano Germosén (D. M.)"
+    },
+    {
+      "code": "090300",
+      "label": "Municipio Gaspar Hernández"
+    },
+    {
+      "code": "090301",
+      "label": "Gaspar Hernández (D. M.)"
+    },
+    {
+      "code": "090302",
+      "label": "Joba Arriba (D. M.)"
+    },
+    {
+      "code": "090303",
+      "label": "Veragua (D. M.)"
+    },
+    {
+      "code": "090304",
+      "label": "Villa Magante (D. M.)"
+    },
+    {
+      "code": "090400",
+      "label": "Municipio Jamao al Norte"
+    },
+    {
+      "code": "090401",
+      "label": "Jamao al Norte (D. M.)"
+    },
+    {
+      "code": "100000",
+      "label": "Provincia Independencia"
+    },
+    {
+      "code": "100100",
+      "label": "Municipio Jimaní"
+    },
+    {
+      "code": "100101",
+      "label": "Jimaní (D. M.)"
+    },
+    {
+      "code": "100102",
+      "label": "El Limón (D. M.)"
+    },
+    {
+      "code": "100103",
+      "label": "Boca de Cachón (D. M.)"
+    },
+    {
+      "code": "100200",
+      "label": "Municipio Duvergé"
+    },
+    {
+      "code": "100201",
+      "label": "Duvergé (D. M.)"
+    },
+    {
+      "code": "100202",
+      "label": "Vengan a Ver (D. M.)"
+    },
+    {
+      "code": "100300",
+      "label": "Municipio la Descubierta"
+    },
+    {
+      "code": "100301",
+      "label": "La Descubierta (D. M.)"
+    },
+    {
+      "code": "100400",
+      "label": "Municipio Postrer Río"
+    },
+    {
+      "code": "100401",
+      "label": "Postrer Río (D. M.)"
+    },
+    {
+      "code": "100402",
+      "label": "Guayabal (D. M.)"
+    },
+    {
+      "code": "100500",
+      "label": "Municipio Cristóbal"
+    },
+    {
+      "code": "100501",
+      "label": "Cristóbal (D. M.)"
+    },
+    {
+      "code": "100502",
+      "label": "Batey 8 (D. M.)"
+    },
+    {
+      "code": "100600",
+      "label": "Municipio Mella"
+    },
+    {
+      "code": "100601",
+      "label": "Mella (D. M.)"
+    },
+    {
+      "code": "100602",
+      "label": "La Colonia (D. M.)"
+    },
+    {
+      "code": "110000",
+      "label": "Provincia la Altagracia"
+    },
+    {
+      "code": "110100",
+      "label": "Municipio Higüey"
+    },
+    {
+      "code": "110101",
+      "label": "Higüey (D. M.)"
+    },
+    {
+      "code": "110102",
+      "label": "Las Lagunas de Nisibón (D. M.)"
+    },
+    {
+      "code": "110103",
+      "label": "La Otra Banda (D. M.)"
+    },
+    {
+      "code": "110104",
+      "label": "Verón Punta Cana (d. M.) (incluye Bávaro)"
+    },
+    {
+      "code": "110200",
+      "label": "Municipio San Rafael del Yuma"
+    },
+    {
+      "code": "110201",
+      "label": "San Rafael del Yuma (D. M.)"
+    },
+    {
+      "code": "110202",
+      "label": "Boca de Yuma (D. M.)"
+    },
+    {
+      "code": "110203",
+      "label": "Bayahíbe (D. M.)"
+    },
+    {
+      "code": "120000",
+      "label": "Provincia la Romana"
+    },
+    {
+      "code": "120100",
+      "label": "Municipio la Romana"
+    },
+    {
+      "code": "120101",
+      "label": "La Romana (D. M.)"
+    },
+    {
+      "code": "120102",
+      "label": "Caleta (D. M.)"
+    },
+    {
+      "code": "120200",
+      "label": "Municipio Guaymate"
+    },
+    {
+      "code": "120201",
+      "label": "Guaymate (D. M.)"
+    },
+    {
+      "code": "120300",
+      "label": "Municipio Villa Hermosa"
+    },
+    {
+      "code": "120301",
+      "label": "Villa Hermosa (D. M.)"
+    },
+    {
+      "code": "120302",
+      "label": "Cumayasa (D. M.)"
+    },
+    {
+      "code": "130000",
+      "label": "Provincia la Vega"
+    },
+    {
+      "code": "130100",
+      "label": "Municipio la Vega"
+    },
+    {
+      "code": "130101",
+      "label": "La Vega (D. M.)"
+    },
+    {
+      "code": "130102",
+      "label": "Río Verde Arriba (D. M.)"
+    },
+    {
+      "code": "130103",
+      "label": "El Ranchito (D. M.)"
+    },
+    {
+      "code": "130104",
+      "label": "Taveras (D. M.)"
+    },
+    {
+      "code": "130105",
+      "label": "Don Juan Rodríguez (d.m.)"
+    },
+    {
+      "code": "130200",
+      "label": "Municipio Constanza"
+    },
+    {
+      "code": "130201",
+      "label": "Constanza (D. M.)"
+    },
+    {
+      "code": "130202",
+      "label": "Tireo (D. M.)"
+    },
+    {
+      "code": "130203",
+      "label": "La Sabina (D. M.)"
+    },
+    {
+      "code": "130300",
+      "label": "Municipio Jarabacoa"
+    },
+    {
+      "code": "130301",
+      "label": "Jarabacoa (D. M.)"
+    },
+    {
+      "code": "130302",
+      "label": "Buena Vista (D. M.)"
+    },
+    {
+      "code": "130303",
+      "label": "Manabao (D. M.)"
+    },
+    {
+      "code": "130400",
+      "label": "Municipio Jima Abajo"
+    },
+    {
+      "code": "130401",
+      "label": "Jima Abajo (D. M.)"
+    },
+    {
+      "code": "130402",
+      "label": "Rincón (D. M.)"
+    },
+    {
+      "code": "140000",
+      "label": "Provincia María Trinidad Sánchez"
+    },
+    {
+      "code": "140100",
+      "label": "Municipio Nagua"
+    },
+    {
+      "code": "140101",
+      "label": "Nagua (D. M.)"
+    },
+    {
+      "code": "140102",
+      "label": "San José de Matanzas (D. M.)"
+    },
+    {
+      "code": "140103",
+      "label": "Las Gordas (D. M.)"
+    },
+    {
+      "code": "140104",
+      "label": "Arroyo al Medio (D. M.)"
+    },
+    {
+      "code": "140200",
+      "label": "Municipio Cabrera"
+    },
+    {
+      "code": "140201",
+      "label": "Cabrera (D. M.)"
+    },
+    {
+      "code": "140202",
+      "label": "Arroyo Salado (D. M.)"
+    },
+    {
+      "code": "140203",
+      "label": "La Entrada (D. M.)"
+    },
+    {
+      "code": "140300",
+      "label": "Municipio el Factor"
+    },
+    {
+      "code": "140301",
+      "label": "El Factor (D. M.)"
+    },
+    {
+      "code": "140302",
+      "label": "El Pozo (D. M.)"
+    },
+    {
+      "code": "140400",
+      "label": "Municipio Río San Juan"
+    },
+    {
+      "code": "140401",
+      "label": "Río San Juan (D. M.)"
+    },
+    {
+      "code": "150000",
+      "label": "Provincia Monte Cristi"
+    },
+    {
+      "code": "150100",
+      "label": "Municipio Monte Cristi"
+    },
+    {
+      "code": "150101",
+      "label": "Monte Cristi (D. M.)"
+    },
+    {
+      "code": "150200",
+      "label": "Municipio Castañuelas"
+    },
+    {
+      "code": "150201",
+      "label": "Castañuelas (D. M.)"
+    },
+    {
+      "code": "150202",
+      "label": "Palo Verde (D. M.)"
+    },
+    {
+      "code": "150300",
+      "label": "Municipio Guayubín"
+    },
+    {
+      "code": "150301",
+      "label": "Guayubín (D. M.)"
+    },
+    {
+      "code": "150302",
+      "label": "Villa Elisa (D. M.)"
+    },
+    {
+      "code": "150303",
+      "label": "Hatillo Palma (D. M.)"
+    },
+    {
+      "code": "150304",
+      "label": "Cana Chapetón (D. M.)"
+    },
+    {
+      "code": "150400",
+      "label": "Municipio las Matas de Santa Cruz"
+    },
+    {
+      "code": "150401",
+      "label": "Las Matas de Santa Cruz (D. M.)"
+    },
+    {
+      "code": "150500",
+      "label": "Municipio Pepillo Salcedo"
+    },
+    {
+      "code": "150501",
+      "label": "Pepillo Salcedo (manzanillo)"
+    },
+    {
+      "code": "150502",
+      "label": "Santa María (D. M.)"
+    },
+    {
+      "code": "150600",
+      "label": "Municipio Villa Vásquez"
+    },
+    {
+      "code": "150601",
+      "label": "Villa Vásquez"
+    },
+    {
+      "code": "160000",
+      "label": "Provincia Pedernales"
+    },
+    {
+      "code": "160100",
+      "label": "Municipio Pedernales"
+    },
+    {
+      "code": "160101",
+      "label": "Pedernales"
+    },
+    {
+      "code": "160102",
+      "label": "José Francisco Peña Gómez (D. M.)"
+    },
+    {
+      "code": "160200",
+      "label": "Municipio Oviedo"
+    },
+    {
+      "code": "160201",
+      "label": "Oviedo"
+    },
+    {
+      "code": "160202",
+      "label": "Juancho (D. M.)"
+    },
+    {
+      "code": "170000",
+      "label": "Provincia Peravia"
+    },
+    {
+      "code": "170100",
+      "label": "Municipio Baní"
+    },
+    {
+      "code": "170101",
+      "label": "Baní (D. M.)"
+    },
+    {
+      "code": "170102",
+      "label": "Matanzas (D. M.)"
+    },
+    {
+      "code": "170103",
+      "label": "Villa Fundación (D. M.)"
+    },
+    {
+      "code": "170104",
+      "label": "Sabana Buey (D. M.)"
+    },
+    {
+      "code": "170105",
+      "label": "Paya (D. M.)"
+    },
+    {
+      "code": "170106",
+      "label": "Villa Sombrero (D. M.)"
+    },
+    {
+      "code": "170107",
+      "label": "El Carretón (D. M.)"
+    },
+    {
+      "code": "170108",
+      "label": "Catalina (D. M.)"
+    },
+    {
+      "code": "170109",
+      "label": "El Limonal (D. M.)"
+    },
+    {
+      "code": "170110",
+      "label": "Las Barías (D. M.)"
+    },
+    {
+      "code": "170200",
+      "label": "Municipio Nizao"
+    },
+    {
+      "code": "170201",
+      "label": "Nizao"
+    },
+    {
+      "code": "170202",
+      "label": "Pizarrete (D. M.)"
+    },
+    {
+      "code": "170203",
+      "label": "Santana (D. M.)"
+    },
+    {
+      "code": "170300",
+      "label": "Matanzas"
+    },
+    {
+      "code": "170301",
+      "label": "Matanzas"
+    },
+    {
+      "code": "180000",
+      "label": "Provincia Puerto Plata"
+    },
+    {
+      "code": "180100",
+      "label": "Municipio Puerto Plata"
+    },
+    {
+      "code": "180101",
+      "label": "Puerto Plata (D. M.)"
+    },
+    {
+      "code": "180102",
+      "label": "Yásica Arriba (D. M.)"
+    },
+    {
+      "code": "180103",
+      "label": "Maimón (D. M.)"
+    },
+    {
+      "code": "180200",
+      "label": "Municipio Altamira"
+    },
+    {
+      "code": "180201",
+      "label": "Altamira"
+    },
+    {
+      "code": "180202",
+      "label": "Río Grande (D. M.)"
+    },
+    {
+      "code": "180300",
+      "label": "Municipio Guananico"
+    },
+    {
+      "code": "180301",
+      "label": "Guananico"
+    },
+    {
+      "code": "180400",
+      "label": "Municipio Imbert"
+    },
+    {
+      "code": "180401",
+      "label": "Imbert"
+    },
+    {
+      "code": "180500",
+      "label": "Municipio los Hidalgos"
+    },
+    {
+      "code": "180501",
+      "label": "Los Hidalgos"
+    },
+    {
+      "code": "180502",
+      "label": "Navas (D. M.)"
+    },
+    {
+      "code": "180600",
+      "label": "Municipio Luperón"
+    },
+    {
+      "code": "180601",
+      "label": "Luperón"
+    },
+    {
+      "code": "180602",
+      "label": "La Isabela (D. M.)"
+    },
+    {
+      "code": "180603",
+      "label": "Belloso (D. M.)"
+    },
+    {
+      "code": "180604",
+      "label": "El Estrecho de Luperón Omar Bross (D. M.)"
+    },
+    {
+      "code": "180700",
+      "label": "Municipio Sosúa"
+    },
+    {
+      "code": "180701",
+      "label": "Sosúa"
+    },
+    {
+      "code": "180702",
+      "label": "Cabarete (D. M.)"
+    },
+    {
+      "code": "180703",
+      "label": "Sabaneta de Yásica (D. M.)"
+    },
+    {
+      "code": "180800",
+      "label": "Municipio Villa Isabela"
+    },
+    {
+      "code": "180801",
+      "label": "Villa Isabela"
+    },
+    {
+      "code": "180802",
+      "label": "Estero Hondo (D. M.)"
+    },
+    {
+      "code": "180803",
+      "label": "La Jaiba (D. M.)"
+    },
+    {
+      "code": "180804",
+      "label": "Gualete (D. M.)"
+    },
+    {
+      "code": "180900",
+      "label": "Municipio Villa Montellano"
+    },
+    {
+      "code": "180901",
+      "label": "Villa Montellano"
+    },
+    {
+      "code": "190000",
+      "label": "Provincia Hermanas Mirabal"
+    },
+    {
+      "code": "190100",
+      "label": "Municipio Salcedo"
+    },
+    {
+      "code": "190101",
+      "label": "Salcedo"
+    },
+    {
+      "code": "190102",
+      "label": "Jamao Afuera (D. M.)"
+    },
+    {
+      "code": "190200",
+      "label": "Municipio Tenares"
+    },
+    {
+      "code": "190201",
+      "label": "Tenares"
+    },
+    {
+      "code": "190202",
+      "label": "Blanco (D. M.)"
+    },
+    {
+      "code": "190300",
+      "label": "Municipio Villa Tapia"
+    },
+    {
+      "code": "190301",
+      "label": "Villa Tapia"
+    },
+    {
+      "code": "200000",
+      "label": "Provincia Samaná"
+    },
+    {
+      "code": "200100",
+      "label": "Municipio Samaná"
+    },
+    {
+      "code": "200101",
+      "label": "Samaná"
+    },
+    {
+      "code": "200102",
+      "label": "El Limón (D. M.)"
+    },
+    {
+      "code": "200103",
+      "label": "Arroyo Barril (D. M.)"
+    },
+    {
+      "code": "200104",
+      "label": "Las Galeras (D. M.)"
+    },
+    {
+      "code": "200200",
+      "label": "Municipio Sánchez"
+    },
+    {
+      "code": "200201",
+      "label": "Sánchez (D. M.)"
+    },
+    {
+      "code": "200300",
+      "label": "Municipio las Terrenas"
+    },
+    {
+      "code": "200301",
+      "label": "Las Terrenas"
+    },
+    {
+      "code": "210000",
+      "label": "Provincia San Cristóbal"
+    },
+    {
+      "code": "210100",
+      "label": "Municipio San Cristóbal"
+    },
+    {
+      "code": "210101",
+      "label": "San Cristóbal (D. M.)"
+    },
+    {
+      "code": "210102",
+      "label": "Hato Damas (D. M.)"
+    },
+    {
+      "code": "210103",
+      "label": "Hatillo (D. M.)"
+    },
+    {
+      "code": "210200",
+      "label": "Municipio Sabana Grande de Palenque"
+    },
+    {
+      "code": "210201",
+      "label": "Sabana Grande de Palenque (D. M.)"
+    },
+    {
+      "code": "210300",
+      "label": "Municipio Bajos de Haina"
+    },
+    {
+      "code": "210301",
+      "label": "Bajos de Haina"
+    },
+    {
+      "code": "210302",
+      "label": "El Carril (D. M.)"
+    },
+    {
+      "code": "210303",
+      "label": "Quita Sueño (D. M.)"
+    },
+    {
+      "code": "210400",
+      "label": "Municipio Cambita Garabitos"
+    },
+    {
+      "code": "210401",
+      "label": "Cambita Garabitos"
+    },
+    {
+      "code": "210402",
+      "label": "Cambita el Pueblecito (D. M.)"
+    },
+    {
+      "code": "210500",
+      "label": "Municipio Villa Altagracia"
+    },
+    {
+      "code": "210501",
+      "label": "Villa Altagracia"
+    },
+    {
+      "code": "210502",
+      "label": "San José del Puerto (D. M.)"
+    },
+    {
+      "code": "210503",
+      "label": "Medina (D. M.)"
+    },
+    {
+      "code": "210504",
+      "label": "La Cuchilla (D. M.)"
+    },
+    {
+      "code": "210600",
+      "label": "Municipio Yaguate"
+    },
+    {
+      "code": "210601",
+      "label": "Yaguate (D. M.)"
+    },
+    {
+      "code": "210602",
+      "label": "Doña Ana (D. M.)"
+    },
+    {
+      "code": "210700",
+      "label": "Municipio San Gregorio de Nigua"
+    },
+    {
+      "code": "210701",
+      "label": "San Gregorio de Nigua"
+    },
+    {
+      "code": "210800",
+      "label": "Municipio los Cacaos"
+    },
+    {
+      "code": "210801",
+      "label": "Los Cacaos (D. M.)"
+    },
+    {
+      "code": "220000",
+      "label": "Provincia San Juan"
+    },
+    {
+      "code": "220100",
+      "label": "Municipio San Juan"
+    },
+    {
+      "code": "220101",
+      "label": "San Juan"
+    },
+    {
+      "code": "220102",
+      "label": "Pedro Corto (D. M.)"
+    },
+    {
+      "code": "220103",
+      "label": "Sabaneta (D. M.)"
+    },
+    {
+      "code": "220104",
+      "label": "Sabana Alta (D. M.)"
+    },
+    {
+      "code": "220105",
+      "label": "El Rosario (D. M.)"
+    },
+    {
+      "code": "220106",
+      "label": "Hato del Padre (D. M.)"
+    },
+    {
+      "code": "220107",
+      "label": "Guanito (D. M.)"
+    },
+    {
+      "code": "220108",
+      "label": "La Jagua (D. M.)"
+    },
+    {
+      "code": "220109",
+      "label": "Las Maguanas-Hato Nuevo (D. M.)"
+    },
+    {
+      "code": "220110",
+      "label": "Las Charcas de María Nova (D. M.)"
+    },
+    {
+      "code": "220111",
+      "label": "Las Zanjas (D. M.)"
+    },
+    {
+      "code": "220200",
+      "label": "Municipio Bohechío"
+    },
+    {
+      "code": "220201",
+      "label": "Bohechío"
+    },
+    {
+      "code": "220202",
+      "label": "Arroyo Cano (D. M.)"
+    },
+    {
+      "code": "220203",
+      "label": "Yaque (D. M.)"
+    },
+    {
+      "code": "220300",
+      "label": "Municipio el Cercado"
+    },
+    {
+      "code": "220301",
+      "label": "El Cercado"
+    },
+    {
+      "code": "220302",
+      "label": "Derrumbadero (D. M.)"
+    },
+    {
+      "code": "220303",
+      "label": "Batista (D. M.)"
+    },
+    {
+      "code": "220400",
+      "label": "Municipio Juan de Herrera"
+    },
+    {
+      "code": "220401",
+      "label": "Juan de Herrera"
+    },
+    {
+      "code": "220402",
+      "label": "Jínova (D. M.)"
+    },
+    {
+      "code": "220500",
+      "label": "Municipio las Matas de Farfán"
+    },
+    {
+      "code": "220501",
+      "label": "Las Matas de Farfán"
+    },
+    {
+      "code": "220502",
+      "label": "Matayaya (D. M.)"
+    },
+    {
+      "code": "220503",
+      "label": "Carrera de Yeguas (D. M.)"
+    },
+    {
+      "code": "220600",
+      "label": "Municipio Vallejuelo"
+    },
+    {
+      "code": "220601",
+      "label": "Vallejuelo"
+    },
+    {
+      "code": "220602",
+      "label": "Jorjillo (D. M.)"
+    },
+    {
+      "code": "230000",
+      "label": "Provincia San Pedro de Macorís"
+    },
+    {
+      "code": "230100",
+      "label": "Municipio San Pedro de Macorís"
+    },
+    {
+      "code": "230101",
+      "label": "San Pedro de Macorís"
+    },
+    {
+      "code": "230200",
+      "label": "Municipio los Llanos"
+    },
+    {
+      "code": "230201",
+      "label": "Los Llanos"
+    },
+    {
+      "code": "230202",
+      "label": "El Puerto (D. M.)"
+    },
+    {
+      "code": "230203",
+      "label": "Gautier (D. M.)"
+    },
+    {
+      "code": "230300",
+      "label": "Municipio Ramón Santana"
+    },
+    {
+      "code": "230301",
+      "label": "Ramón Santana"
+    },
+    {
+      "code": "230400",
+      "label": "Municipio Consuelo"
+    },
+    {
+      "code": "230401",
+      "label": "Consuelo"
+    },
+    {
+      "code": "230500",
+      "label": "Municipio Quisqueya"
+    },
+    {
+      "code": "230501",
+      "label": "Quisqueya"
+    },
+    {
+      "code": "230600",
+      "label": "Municipio Guayacanes"
+    },
+    {
+      "code": "230601",
+      "label": "Guayacanes"
+    },
+    {
+      "code": "240000",
+      "label": "Provincia Sanchez Ramírez"
+    },
+    {
+      "code": "240100",
+      "label": "Municipio Cotuí"
+    },
+    {
+      "code": "240101",
+      "label": "Cotuí"
+    },
+    {
+      "code": "240102",
+      "label": "Quita Sueño (D. M.)"
+    },
+    {
+      "code": "240103",
+      "label": "Caballero (D. M.)"
+    },
+    {
+      "code": "240104",
+      "label": "Comedero Arriba (D. M.)"
+    },
+    {
+      "code": "240105",
+      "label": "Platanal (D. M.)"
+    },
+    {
+      "code": "240106",
+      "label": "Zambrana Abajo"
+    },
+    {
+      "code": "240200",
+      "label": "Municipio Cevicos"
+    },
+    {
+      "code": "240201",
+      "label": "Cevicos"
+    },
+    {
+      "code": "240202",
+      "label": "La Cueva (D. M.)"
+    },
+    {
+      "code": "240300",
+      "label": "Municipio Fantino"
+    },
+    {
+      "code": "240301",
+      "label": "Fantino"
+    },
+    {
+      "code": "240400",
+      "label": "Municipio la Mata"
+    },
+    {
+      "code": "240401",
+      "label": "La Mata"
+    },
+    {
+      "code": "240402",
+      "label": "La Bija (D. M.)"
+    },
+    {
+      "code": "240403",
+      "label": "Angelina (D. M.)"
+    },
+    {
+      "code": "240404",
+      "label": "Hernando Alonzo (D. M.)"
+    },
+    {
+      "code": "250000",
+      "label": "Provincia Santiago"
+    },
+    {
+      "code": "250100",
+      "label": "Municipio Santiago"
+    },
+    {
+      "code": "250101",
+      "label": "Santiago"
+    },
+    {
+      "code": "250102",
+      "label": "Pedro García (D. M.)"
+    },
+    {
+      "code": "250104",
+      "label": "Baitoa (D. M.)"
+    },
+    {
+      "code": "250105",
+      "label": "La Canela (D. M.)"
+    },
+    {
+      "code": "250106",
+      "label": "San Francisco de Jacagua (D. M.)"
+    },
+    {
+      "code": "250107",
+      "label": "Hato del Yaque (D. M.)"
+    },
+    {
+      "code": "250200",
+      "label": "Municipio Bisonó"
+    },
+    {
+      "code": "250201",
+      "label": "Villa Bisonó (navarrete) (D. M.)"
+    },
+    {
+      "code": "250300",
+      "label": "Municipio Jánico"
+    },
+    {
+      "code": "250301",
+      "label": "Jánico"
+    },
+    {
+      "code": "250302",
+      "label": "Juncalito (D. M.)"
+    },
+    {
+      "code": "250303",
+      "label": "El Caimito (D. M.)"
+    },
+    {
+      "code": "250400",
+      "label": "Municipio Licey al Medio"
+    },
+    {
+      "code": "250401",
+      "label": "Licey al Medio"
+    },
+    {
+      "code": "250402",
+      "label": "Las Palomas (D. M.)"
+    },
+    {
+      "code": "250500",
+      "label": "Municipio San José de las Matas"
+    },
+    {
+      "code": "250501",
+      "label": "San José de las Matas"
+    },
+    {
+      "code": "250502",
+      "label": "El Rubio (D. M.)"
+    },
+    {
+      "code": "250503",
+      "label": "La Cuesta (D. M.)"
+    },
+    {
+      "code": "250504",
+      "label": "Las Placetas (D. M.)"
+    },
+    {
+      "code": "250600",
+      "label": "Municipio Tamboril"
+    },
+    {
+      "code": "250601",
+      "label": "Tamboril"
+    },
+    {
+      "code": "250602",
+      "label": "Canca la Piedra (D. M.)"
+    },
+    {
+      "code": "250700",
+      "label": "Municipio Villa González"
+    },
+    {
+      "code": "250701",
+      "label": "Villa González"
+    },
+    {
+      "code": "250702",
+      "label": "Palmar Arriba (D. M.)"
+    },
+    {
+      "code": "250703",
+      "label": "El Limón (D. M.)"
+    },
+    {
+      "code": "250800",
+      "label": "Municipio Puñal"
+    },
+    {
+      "code": "250801",
+      "label": "Puñal"
+    },
+    {
+      "code": "250802",
+      "label": "Guayabal (D. M.)"
+    },
+    {
+      "code": "250803",
+      "label": "Canabacoa (D. M.)"
+    },
+    {
+      "code": "250900",
+      "label": "Municipio Sabana Iglesia"
+    },
+    {
+      "code": "250901",
+      "label": "Sabana Iglesia"
+    },
+    {
+      "code": "251000",
+      "label": "Baitoa"
+    },
+    {
+      "code": "251001",
+      "label": "Baitoa"
+    },
+    {
+      "code": "260000",
+      "label": "Provincia Santiago Rodríguez"
+    },
+    {
+      "code": "260100",
+      "label": "Municipio San Ignacio de Sabaneta"
+    },
+    {
+      "code": "260101",
+      "label": "San Ignacio de Sabaneta (D. M.)"
+    },
+    {
+      "code": "260200",
+      "label": "Municipio Villa los Almácigos"
+    },
+    {
+      "code": "260201",
+      "label": "Villa los Almácigos (D. M.)"
+    },
+    {
+      "code": "260300",
+      "label": "Municipio Monción"
+    },
+    {
+      "code": "260301",
+      "label": "Monción (D. M.)"
+    },
+    {
+      "code": "270000",
+      "label": "Provincia Valverde"
+    },
+    {
+      "code": "270100",
+      "label": "Municipio Mao"
+    },
+    {
+      "code": "270101",
+      "label": "Mao (D. M.)"
+    },
+    {
+      "code": "270102",
+      "label": "Amina (D. M.)"
+    },
+    {
+      "code": "270103",
+      "label": "Jaibón (pueblo Nuevo) (D. M.)"
+    },
+    {
+      "code": "270104",
+      "label": "Guatapanal (D. M.)"
+    },
+    {
+      "code": "270200",
+      "label": "Municipio Esperanza"
+    },
+    {
+      "code": "270201",
+      "label": "Esperanza"
+    },
+    {
+      "code": "270202",
+      "label": "Maizal (D. M.)"
+    },
+    {
+      "code": "270203",
+      "label": "Jicomé (D. M.)"
+    },
+    {
+      "code": "270204",
+      "label": "Boca de Mao (D. M.)"
+    },
+    {
+      "code": "270205",
+      "label": "Paradero (D. M.)"
+    },
+    {
+      "code": "270300",
+      "label": "Municipio Laguna Salada"
+    },
+    {
+      "code": "270301",
+      "label": "Laguna Salada (D. M.)"
+    },
+    {
+      "code": "270302",
+      "label": "Jaibón (D. M.)"
+    },
+    {
+      "code": "270303",
+      "label": "La Caya (D. M.)"
+    },
+    {
+      "code": "270304",
+      "label": "Cruce de Guayacanes (D. M.)"
+    },
+    {
+      "code": "280000",
+      "label": "Provincia Monseñor Nouel"
+    },
+    {
+      "code": "280100",
+      "label": "Municipio Bonao"
+    },
+    {
+      "code": "280101",
+      "label": "Bonao (D. M.)"
+    },
+    {
+      "code": "280102",
+      "label": "Sabana del Puerto (D. M.)"
+    },
+    {
+      "code": "280103",
+      "label": "Juma Bejucal (D. M.)"
+    },
+    {
+      "code": "280104",
+      "label": "Arroyo Toro - Masipedro (D. M.)"
+    },
+    {
+      "code": "280105",
+      "label": "Jayaco (D. M.)"
+    },
+    {
+      "code": "280106",
+      "label": "La Salvia - los Quemados (D. M.)"
+    },
+    {
+      "code": "280200",
+      "label": "Municipio Maimón"
+    },
+    {
+      "code": "280201",
+      "label": "Maimón (D. M.)"
+    },
+    {
+      "code": "280300",
+      "label": "Municipio Piedra Blanca"
+    },
+    {
+      "code": "280301",
+      "label": "Piedra Blanca (D. M.)"
+    },
+    {
+      "code": "280302",
+      "label": "Villa de Sonador (D. M.)"
+    },
+    {
+      "code": "280303",
+      "label": "Juan Adrián (D. M.)"
+    },
+    {
+      "code": "290000",
+      "label": "Provincia Monte Plata"
+    },
+    {
+      "code": "290100",
+      "label": "Municipio Monte Plata"
+    },
+    {
+      "code": "290101",
+      "label": "Monte Plata (D. M.)"
+    },
+    {
+      "code": "290102",
+      "label": "Don Juan (D. M.)"
+    },
+    {
+      "code": "290103",
+      "label": "Chirino (D. M.)"
+    },
+    {
+      "code": "290104",
+      "label": "Boyá (D. M.)"
+    },
+    {
+      "code": "290200",
+      "label": "Municipio Bayaguana"
+    },
+    {
+      "code": "290201",
+      "label": "Bayaguana (D. M.)"
+    },
+    {
+      "code": "290300",
+      "label": "Municipio Sabana Grande de Boyá"
+    },
+    {
+      "code": "290301",
+      "label": "Sabana Grande de Boyá (D. M.)"
+    },
+    {
+      "code": "290302",
+      "label": "Gonzalo (D. M.)"
+    },
+    {
+      "code": "290303",
+      "label": "Majagual (D. M.)"
+    },
+    {
+      "code": "290400",
+      "label": "Municipio Yamasá"
+    },
+    {
+      "code": "290402",
+      "label": "Los Botados (D. M.)"
+    },
+    {
+      "code": "290403",
+      "label": "Mamá Tingó (D. M.)"
+    },
+    {
+      "code": "290500",
+      "label": "Municipio Peralvillo"
+    },
+    {
+      "code": "290501",
+      "label": "Peralvillo (D. M.)"
+    },
+    {
+      "code": "300000",
+      "label": "Provincia Hato Mayor"
+    },
+    {
+      "code": "300100",
+      "label": "Municipio Hato Mayor"
+    },
+    {
+      "code": "300101",
+      "label": "Hato Mayor (D. M.)"
+    },
+    {
+      "code": "300102",
+      "label": "Yerba Buena (D. M.)"
+    },
+    {
+      "code": "300103",
+      "label": "Mata Palacio (D. M.)"
+    },
+    {
+      "code": "300104",
+      "label": "Guayabo Dulce (D. M.)"
+    },
+    {
+      "code": "300200",
+      "label": "Municipio Sabana de la Mar"
+    },
+    {
+      "code": "300201",
+      "label": "Sabana de la Mar (D. M.)"
+    },
+    {
+      "code": "300202",
+      "label": "Elupina Cordero de las Cañitas (D. M.)"
+    },
+    {
+      "code": "300300",
+      "label": "Municipio el Valle"
+    },
+    {
+      "code": "300301",
+      "label": "El Valle (D. M.)"
+    },
+    {
+      "code": "310000",
+      "label": "Provincia San José de Ocoa"
+    },
+    {
+      "code": "310100",
+      "label": "Municipio San José de Ocoa"
+    },
+    {
+      "code": "310101",
+      "label": "San José de Ocoa (D. M.)"
+    },
+    {
+      "code": "310102",
+      "label": "La Ciénaga (D. M.)"
+    },
+    {
+      "code": "310103",
+      "label": "Nizao - las Auyamas (D. M.)"
+    },
+    {
+      "code": "310104",
+      "label": "El Pinar (D. M.)"
+    },
+    {
+      "code": "310105",
+      "label": "El Naranjal (D. M.)"
+    },
+    {
+      "code": "310200",
+      "label": "Municipio Sabana Larga"
+    },
+    {
+      "code": "310201",
+      "label": "Sabana Larga (D. M.)"
+    },
+    {
+      "code": "310300",
+      "label": "Municipio Rancho Arriba"
+    },
+    {
+      "code": "310301",
+      "label": "Rancho Arriba (D. M.)"
+    },
+    {
+      "code": "320000",
+      "label": "Provincia Santo Domingo"
+    },
+    {
+      "code": "320100",
+      "label": "Municipio Santo Domingo Este"
+    },
+    {
+      "code": "320101",
+      "label": "Santo Domingo Este (D. M.)"
+    },
+    {
+      "code": "320102",
+      "label": "San Luis (D. M.)"
+    },
+    {
+      "code": "320200",
+      "label": "Municipio Santo Domingo Oeste"
+    },
+    {
+      "code": "320201",
+      "label": "Santo Domingo Oeste (D. M.)"
+    },
+    {
+      "code": "320300",
+      "label": "Municipio Santo Domingo Norte"
+    },
+    {
+      "code": "320301",
+      "label": "Santo Domingo Norte (D. M.)"
+    },
+    {
+      "code": "320302",
+      "label": "La Victoria (D. M.)"
+    },
+    {
+      "code": "320400",
+      "label": "Municipio Boca Chica"
+    },
+    {
+      "code": "320401",
+      "label": "Boca Chica (D. M.)"
+    },
+    {
+      "code": "320402",
+      "label": "La Caleta (D. M.)"
+    },
+    {
+      "code": "320500",
+      "label": "Municipio San Antonio de Guerra"
+    },
+    {
+      "code": "320501",
+      "label": "San Antonio de Guerra (D. M.)"
+    },
+    {
+      "code": "320502",
+      "label": "Hato Viejo (D. M.)"
+    },
+    {
+      "code": "320600",
+      "label": "Municipio los Alcarrizos"
+    },
+    {
+      "code": "320601",
+      "label": "Los Alcarrizos (D. M.)"
+    },
+    {
+      "code": "320602",
+      "label": "Palmarejo-Villa Linda (D. M.)"
+    },
+    {
+      "code": "320603",
+      "label": "Pantoja (D. M.)"
+    },
+    {
+      "code": "320700",
+      "label": "Municipio Pedro Brand"
+    },
+    {
+      "code": "320701",
+      "label": "Pedro Brand (D. M.)"
+    },
+    {
+      "code": "320702",
+      "label": "La Guáyiga (D. M.)"
+    },
+    {
+      "code": "320703",
+      "label": "La Cuaba (D. M.)"
+    }
+  ]
+}

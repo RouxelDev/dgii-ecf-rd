@@ -1,0 +1,254 @@
+{
+  "total": 62,
+  "source": "DGII Tabla II UnidadMedidaType (e-CF v1.0)",
+  "items": [
+    {
+      "code": "1",
+      "label": "Barril"
+    },
+    {
+      "code": "2",
+      "label": "Bolsa"
+    },
+    {
+      "code": "3",
+      "label": "Bote"
+    },
+    {
+      "code": "4",
+      "label": "Bulto"
+    },
+    {
+      "code": "5",
+      "label": "Botella"
+    },
+    {
+      "code": "6",
+      "label": "Caja"
+    },
+    {
+      "code": "7",
+      "label": "Cajetilla"
+    },
+    {
+      "code": "8",
+      "label": "Centímetro"
+    },
+    {
+      "code": "9",
+      "label": "Cilindro"
+    },
+    {
+      "code": "10",
+      "label": "Conjunto"
+    },
+    {
+      "code": "11",
+      "label": "Contenedor"
+    },
+    {
+      "code": "12",
+      "label": "Día"
+    },
+    {
+      "code": "13",
+      "label": "Docena"
+    },
+    {
+      "code": "14",
+      "label": "Fardo"
+    },
+    {
+      "code": "15",
+      "label": "Galón"
+    },
+    {
+      "code": "16",
+      "label": "Grado"
+    },
+    {
+      "code": "17",
+      "label": "Gramo"
+    },
+    {
+      "code": "18",
+      "label": "Granel"
+    },
+    {
+      "code": "19",
+      "label": "Hora"
+    },
+    {
+      "code": "20",
+      "label": "Huacal"
+    },
+    {
+      "code": "21",
+      "label": "Kilogramo"
+    },
+    {
+      "code": "22",
+      "label": "Kilovatio Hora"
+    },
+    {
+      "code": "23",
+      "label": "Libra"
+    },
+    {
+      "code": "24",
+      "label": "Litro"
+    },
+    {
+      "code": "25",
+      "label": "Lote"
+    },
+    {
+      "code": "26",
+      "label": "Metro"
+    },
+    {
+      "code": "27",
+      "label": "Metro Cuadrado"
+    },
+    {
+      "code": "28",
+      "label": "Metro Cúbico"
+    },
+    {
+      "code": "29",
+      "label": "MMBTU"
+    },
+    {
+      "code": "30",
+      "label": "Minuto"
+    },
+    {
+      "code": "31",
+      "label": "Paquete"
+    },
+    {
+      "code": "32",
+      "label": "Par"
+    },
+    {
+      "code": "33",
+      "label": "Pie"
+    },
+    {
+      "code": "34",
+      "label": "Pieza"
+    },
+    {
+      "code": "35",
+      "label": "Rollo"
+    },
+    {
+      "code": "36",
+      "label": "Sobre"
+    },
+    {
+      "code": "37",
+      "label": "Segundo"
+    },
+    {
+      "code": "38",
+      "label": "Tanque"
+    },
+    {
+      "code": "39",
+      "label": "Tonelada"
+    },
+    {
+      "code": "40",
+      "label": "Tubo"
+    },
+    {
+      "code": "41",
+      "label": "Yarda"
+    },
+    {
+      "code": "42",
+      "label": "Yarda Cuadrada"
+    },
+    {
+      "code": "43",
+      "label": "Unidad"
+    },
+    {
+      "code": "44",
+      "label": "Elemento"
+    },
+    {
+      "code": "45",
+      "label": "Millar"
+    },
+    {
+      "code": "46",
+      "label": "Saco"
+    },
+    {
+      "code": "47",
+      "label": "Lata"
+    },
+    {
+      "code": "48",
+      "label": "Display"
+    },
+    {
+      "code": "49",
+      "label": "Bidón"
+    },
+    {
+      "code": "50",
+      "label": "Ración"
+    },
+    {
+      "code": "51",
+      "label": "Quintal"
+    },
+    {
+      "code": "52",
+      "label": "GRT"
+    },
+    {
+      "code": "53",
+      "label": "Pie Cuadrado"
+    },
+    {
+      "code": "54",
+      "label": "Pasajero"
+    },
+    {
+      "code": "55",
+      "label": "Pulgada"
+    },
+    {
+      "code": "56",
+      "label": "Estadía Muelle"
+    },
+    {
+      "code": "57",
+      "label": "Bandeja"
+    },
+    {
+      "code": "58",
+      "label": "Hectárea"
+    },
+    {
+      "code": "59",
+      "label": "Mililitro"
+    },
+    {
+      "code": "60",
+      "label": "Miligramo"
+    },
+    {
+      "code": "61",
+      "label": "Onza"
+    },
+    {
+      "code": "62",
+      "label": "Onza Troy"
+    }
+  ]
+}
