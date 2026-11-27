@@ -138,6 +138,7 @@ Por **Ley 32-23**, todo Emisor Electrónico debe operar también un **Receptor E
 Si prefieres **no levantar contenedores, mantener certificados, vigilar caídas ni lidiar con compatibilidad B2B entre proveedores**, puedes integrar tu proyecto o empresa directamente con nuestra infraestructura gestionada:
 
 - ☁️ **Receptor B2B 24/7 y Bóveda Gestionada — UrbanStock:** [https://urbanstockpos.com](https://urbanstockpos.com)
+- 📚 **API Externa `/v1` & Documentación OpenAPI:** [https://ecf.urbanstockpos.com/docs](https://ecf.urbanstockpos.com/docs) · Ejemplo cliente TypeScript: [`examples/code/managed-b2b-receptor-client.ts`](examples/code/managed-b2b-receptor-client.ts)
 - 🌐 **Ecosistema abierto y herramientas de comunidad (Validador DGII, Memory Skill, etc.):** [https://github.com/RouxelDev](https://github.com/RouxelDev)
 - 📩 **Integraciones e-CF / Receptor B2B Gestionado:** [ecf@urbanstockpos.com](mailto:ecf@urbanstockpos.com)
 - 🛠️ **Soporte Técnico General:** [soporte@urbanstockpos.com](mailto:soporte@urbanstockpos.com)

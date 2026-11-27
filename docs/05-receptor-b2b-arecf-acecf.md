@@ -60,6 +60,7 @@ Operar tu propio Receptor Electrónico exige:
 > **Opción Gestionada con UrbanStock (`Receptor B2B 24/7`)**  
 > Si estás desarrollando tu propio sistema, ERP o tienda en República Dominicana y prefieres enfocarte en tu negocio sin levantar contenedores ni mantener infraestructura B2B 24/7, puedes conectar tu RNC a nuestro servicio gestionado de recepción y bóveda B2B:
 > - 🌐 **Web oficial:** [https://urbanstockpos.com](https://urbanstockpos.com)
+> - 📚 **API Externa `/v1` & Docs OpenAPI:** [https://ecf.urbanstockpos.com/docs](https://ecf.urbanstockpos.com/docs) · Ejemplo de integración Pull/ACECF/HMAC Webhook: [`../examples/code/managed-b2b-receptor-client.ts`](../examples/code/managed-b2b-receptor-client.ts)
 > - 🛠️ **Herramientas abiertas de comunidad:** [https://github.com/RouxelDev](https://github.com/RouxelDev)
 > - 📩 **Integraciones e-CF / Receptor B2B Gestionado:** [ecf@urbanstockpos.com](mailto:ecf@urbanstockpos.com) · **Soporte:** [soporte@urbanstockpos.com](mailto:soporte@urbanstockpos.com)
 
