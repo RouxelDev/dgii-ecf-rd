@@ -61,3 +61,40 @@ Algunas librerías en npm modifican el XML con `@xmldom/xmldom` y vuelven a hace
   2. Verifica que no existan elementos `<CanonicalizationMethod>`, `<SignatureMethod>` o `<DigestMethod>` señuelo escondidos dentro de `<Object>`.
   3. Valida los algoritmos permitidos **después** de `loadSignature()`, no solo por regex previa.
   4. Por defecto (`allowDelegatedPersonalCert = false`), no aceptes que cualquier certificado personal de Cédula (11 dígitos) firme por una empresa de 9 dígitos salvo que esté explícitamente pinneado (fingerprint SHA-256) o en una lista autorizada.
+
+---
+
+## 5. Cadena de Confianza Oficial en RD: TSL de INDOTEL (`tsl.xml`) y CAs Públicas Gratuitas
+
+En producción B2B, para validar que un certificado X.509 recibido fue emitido por una Entidad de Certificación acreditada en República Dominicana **no necesitas buscar ni comprar archivos `.crt` uno por uno**: el **INDOTEL** publica de forma oficial y gratuita la **Lista de Confianza Dominicana (TSL)** en formato ETSI TS 119 612:
+
+- **Portal visor oficial:** [`https://tsl.indotel.gob.do/`](https://tsl.indotel.gob.do/)
+- **XML unificado con todas las CAs de RD:** [`https://applin.indotel.gob.do/tsl/tsl.xml`](https://applin.indotel.gob.do/tsl/tsl.xml)
+
+Dentro de ese único XML vienen empaquetados los certificados públicos raíz e intermedios de todas las entidades cualificadas activas (Cámara de Comercio / **DigiFirma**, **AVANSI / Viafirma**, **OGTIC**, **NOVOSIT / NovoFirma**, **ABA**, **Lleidanet** y **Digito**).
+
+### Repositorios directos públicos verificados (por entidad)
+1. **AVANSI / Viafirma:** [`https://cps.viafirma.do/`](https://cps.viafirma.do/) *(subdominio técnico CPS gratuito; las portadas comerciales venden `.p12`, aquí están los `.crt` raíz/sub-CA públicos)*.
+2. **DigiFirma (Cámara de Comercio Santo Domingo):** [`https://digi.camarasantodomingo.do/informacion-adicional/certificados-raiz/`](https://digi.camarasantodomingo.do/informacion-adicional/certificados-raiz/) *(ojo: el enlace viejo que aún figura en el índice de INDOTEL devuelve `404`; esa nueva ruta incluye `digifirma-cadena-de-confianza.crt` gratis)*.
+3. **ABA (Asociación de Bancos):** [`https://firmadigital.aba.org.do/public/repositorio`](https://firmadigital.aba.org.do/public/repositorio).
+4. **Lleidanet Dominicana:** [`https://certs.esigna.es/root/ca_root_indenova_sl.crt`](https://certs.esigna.es/root/ca_root_indenova_sl.crt).
+
+### Reglas críticas al extraer CAs de `tsl.xml` (Implementado en `src/tslIndotel.ts`)
+Si construyes un parser propio (Node, PHP, Python o C#), aplica **las 4 reglas obligatorias**:
+1. **Elimina `<Signature>` / `<ds:Signature>` primero:** el propio `tsl.xml` viene firmado por INDOTEL; no ingieras el certificado hoja firmante de la lista como si fuera una CA.
+2. **Acota estrictamente a `<ServiceInformation>`:** cada `<TSPService>` puede contener bloques `<ServiceHistory><ServiceHistoryInstance>` con certificados antiguos `withdrawn` o `revoked`. Ignora `<ServiceHistory>`.
+3. **Exige `<ServiceStatus>` vigente** (terminado en `/granted`, `/accorded` o `/active`).
+4. **Exige `basicConstraints.cA === true` y `notAfter > now`:** descarta certificados hoja de sellado de tiempo (`TSA` / `QTST` como `TSU01`) y raíces expiradas.
+
+### Generar tu bundle `indotel-cas.pem` al instante (Node / PHP / Python / C#)
+```bash
+npm run sync-indotel-cas -- --out ./indotel-cas.pem
+```
+Y en Node.js puedes verificar firma XMLDSig + cadena de confianza en una sola llamada:
+```ts
+import { fetchIndotelTrustedCaBundle, verifyXmlSignature } from "dgii-ecf-rd";
+
+const { pems } = await fetchIndotelTrustedCaBundle();
+const check = verifyXmlSignature(incomingXml, { trustedCaPems: pems, requireTrustedCa: true });
+```
+*(En PHP, pasa ese mismo `./indotel-cas.pem` a `openssl_x509_checkpurpose($x509, X509_PURPOSE_ANY, ['./indotel-cas.pem'])` en Producción; nunca uses el almacén genérico del sistema operativo).*

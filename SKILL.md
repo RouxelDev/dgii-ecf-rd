@@ -47,6 +47,9 @@ Compatible con **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf /
    - Factura ya emitida se anula con **`E34`**; folios en blanco sin emitir se anulan con **`ANECF`**.
 8. **Validación W3C Estricta de los XSD DGII:**
    - Al compilar `schemas/*.xsd` con `libxml2`/validadores estrictos W3C, normaliza en memoria los 3 quirks oficiales de DGII (`IndicadorServicioTodoIncluidoType` en `e-CF 31`, `(?:` y `\-` en `ACECF` y `RFCE 32`) sin mutar los XSD originales (`src/xsdValidator.ts`).
+9. **Cadena X.509 INDOTEL TSL vs Certificación DGII en Receptores B2B (`checking_certificate_chain`):**
+   - No valides `<X509Certificate>` de `/fe/autenticacion/api/validacioncertificado` contra el almacén CA genérico del sistema operativo (`ca-certificates` en Linux/Windows rechazará certificados de prueba DGII y las raíces INDOTEL con `HTTP 400 BadRequest`).
+   - En **Producción**, valida la cadena contra el bundle PEM oficial generado desde la TSL de INDOTEL (`npm run sync-indotel-cas -- --out ./indotel-cas.pem`, parser `src/tslIndotel.ts` acotado a `<ServiceInformation>`). En **`TESTECF`/`CERTECF`**, permite certificados de prueba DGII tras verificar XMLDSig + semilla + vigencia (`docs/05-receptor-b2b-arecf-acecf.md`).
 
 ---
 
@@ -55,7 +58,7 @@ Compatible con **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf /
 | Si la tarea trata de... | Lee primero... | Recursos relacionados |
 | :--- | :--- | :--- |
 | **Ambientes, URLs, capacidades `CERTECF`, `statusecf`** | [`docs/01-arquitectura-y-ambientes.md`](docs/01-arquitectura-y-ambientes.md) | `src/cli/probeDgii.ts` |
-| **Semilla, JWT, XMLDSig C14N, `.p12`, delegados** | [`docs/02-autenticacion-semilla-y-xmldsig.md`](docs/02-autenticacion-semilla-y-xmldsig.md) | `src/xmlSigner.ts`, `examples/xml/semilla.xml` |
+| **Semilla, JWT, XMLDSig C14N, `.p12`, CAs INDOTEL TSL** | [`docs/02-autenticacion-semilla-y-xmldsig.md`](docs/02-autenticacion-semilla-y-xmldsig.md) | `src/xmlSigner.ts`, `src/tslIndotel.ts`, `examples/xml/semilla.xml` |
 | **Tipos `E31`–`E47`, ITBIS, retenciones, Norma 10-07** | [`docs/03-tipos-ecf-y-reglas-fiscales.md`](docs/03-tipos-ecf-y-reglas-fiscales.md) | `catalogs/tipos-ecf-y-serie-b.json`, `examples/xml/e*.xml` |
 | **Consumo < RD$250k (`RFCE` vs `<ECF>`)** | [`docs/04-rfce-consumo-menor-250k.md`](docs/04-rfce-consumo-menor-250k.md) | `examples/xml/rfce-32-consumo-menor-250k.xml` |
 | **Receptor B2B `/fe/...`, `ARECF`, `ACECF` o servicio B2B** | [`docs/05-receptor-b2b-arecf-acecf.md`](docs/05-receptor-b2b-arecf-acecf.md) | `examples/xml/arecf-*.xml`, `examples/xml/acecf-*.xml` |

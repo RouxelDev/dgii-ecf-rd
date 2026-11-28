@@ -1,8 +1,28 @@
-const targets = [
+const targets: Array<{
+  label: string;
+  method: string;
+  url: string;
+  reqMethod?: string;
+  reqHeaders?: string;
+  kind?: "semilla" | "status";
+}> = [
   {
     label: "TESTECF Semilla (GET)",
     method: "GET",
     url: "https://ecf.dgii.gov.do/testecf/autenticacion/api/Autenticacion/Semilla",
+    kind: "semilla",
+  },
+  {
+    label: "CERTECF Semilla (GET)",
+    method: "GET",
+    url: "https://ecf.dgii.gov.do/certecf/autenticacion/api/Autenticacion/Semilla",
+    kind: "semilla",
+  },
+  {
+    label: "PROD Semilla (GET)",
+    method: "GET",
+    url: "https://ecf.dgii.gov.do/ecf/autenticacion/api/Autenticacion/Semilla",
+    kind: "semilla",
   },
   {
     label: "TESTECF ValidarSemilla (OPTIONS CORS)",
@@ -30,14 +50,19 @@ const targets = [
     label: "Status Services DGII (ObtenerEstatus)",
     method: "GET",
     url: "https://statusecf.dgii.gov.do/api/EstatusServicios/ObtenerEstatus",
+    kind: "status",
   },
 ];
 
 async function main() {
+  const statusApiKey = (process.env.DGII_STATUS_API_KEY || "").trim();
   for (const ep of targets) {
     const headers: Record<string, string> = {
       Origin: "https://example.com",
     };
+    if (ep.kind === "status" && statusApiKey) {
+      headers["Authorization"] = `Apikey ${statusApiKey}`;
+    }
     if (ep.method === "OPTIONS") {
       headers["Access-Control-Request-Method"] = ep.reqMethod || "POST";
       headers["Access-Control-Request-Headers"] = ep.reqHeaders || "authorization,content-type";
@@ -54,6 +79,11 @@ async function main() {
       if (ep.method === "GET") {
         const body = await res.text();
         console.log("  body:", body.slice(0, 220).replace(/\s+/g, " "));
+        if (ep.kind === "status" && res.status === 401 && !statusApiKey) {
+          console.log(
+            "  nota: statusecf.dgii.gov.do requiere Authorization: Apikey (solicitar a facturacionelectronica@dgii.gov.do); usa Semilla arriba como sonda pública sin API Key."
+          );
+        }
       }
     } catch (err: any) {
       console.error(`\n[${ep.label}] ERROR:`, err?.message || err);

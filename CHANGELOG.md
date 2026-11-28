@@ -4,6 +4,14 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/).
 
+## [1.1.0] - 2026-11-28
+
+### Added
+- **Sincronizador Oficial de CAs INDOTEL (`src/tslIndotel.ts` y CLI `npm run sync-indotel-cas`):** Parser ETSI TS 119 612 seguro (excluye `<Signature>`, `<ServiceHistory>`, hojas TSA `cA: false` y revocados/vencidos) que descarga `https://applin.indotel.gob.do/tsl/tsl.xml` y exporta un bundle PEM listo para Node.js, PHP/OpenSSL, Python y .NET.
+- **Validación de Cadena X.509 en `verifyXmlSignature` (`src/xmlSigner.ts`):** Parámetro opcional `{ trustedCaPems, requireTrustedCa }` para validar certificados entrantes contra la TSL oficial de INDOTEL.
+- **Sonda Completa `Semilla` en los 3 Ambientes (`src/cli/probeDgii.ts`):** Verifica `TESTECF`, `CERTECF` y `PROD` (`Semilla` pública sin API Key) y soporta `DGII_STATUS_API_KEY` en `statusecf.dgii.gov.do`.
+- **Documentación de Campo sobre Trampas #20–#22 (`docs/01`, `02`, `05`, `09`, `12`):** Resolución exacta del error `HTTP 400 BadRequest` en `/validacioncertificado` (`checking_certificate_chain`), guía de repositorios gratuitos INDOTEL (incluyendo ruta vigente de DigiFirma frente al 404 heredado) y obtención de `Apikey` para `statusecf.dgii.gov.do`.
+
 ## [1.0.0] - 2026-11-26
 
 ### Added

@@ -48,7 +48,7 @@ flowchart TB
 | # | Guía | Qué cubre exactamente |
 | :---: | :--- | :--- |
 | **01** | 🌐 [**Arquitectura y Ambientes**](docs/01-arquitectura-y-ambientes.md) | `TESTECF` vs `CERTECF` vs `PROD`, matriz real de capacidades (endpoints deshabilitados en `CERTECF`), `statusecf` (`Apikey`), Keep-Alive TLSv1.2 y headers multipart `text/xml`. |
-| **02** | 🔐 [**Autenticación Semilla y XMLDSig**](docs/02-autenticacion-semilla-y-xmldsig.md) | Flujo `Semilla` -> JWT, firma **W3C C14N Inclusivo + RSA-SHA256**, erradicación del bug `<Comprador/>`, lectura segura de `.p12` por módulo RSA, delegados (11 dígitos) y defensa anti-XSW. |
+| **02** | 🔐 [**Autenticación Semilla y XMLDSig**](docs/02-autenticacion-semilla-y-xmldsig.md) | Flujo `Semilla` -> JWT, firma **W3C C14N Inclusivo + RSA-SHA256**, bug `<Comprador/>`, lectura `.p12` por módulo RSA, delegados (11 dígitos) y **TSL oficial de CAs INDOTEL**. |
 | **03** | 📄 [**Tipos de e-CF (`E31`–`E47`) y Reglas Fiscales**](docs/03-tipos-ecf-y-reglas-fiscales.md) | Tabla maestra completa, desglose `INCLUSIVE`, `IndicadorMontoGravado`, `E46` tasa cero (`3`), `E44` (`RNCComprador` opcional), `E41`/`E47` retenciones, `E34 > 30d`, Norma 10-07 e ISC. |
 | **04** | ⚡ [**RFCE (`E32 < RD$250,000`)**](docs/04-rfce-consumo-menor-250k.md) | Flujo dual (`<ECF>` local + `<RFCE>` en `fc.dgii.gov.do`), extracción de `CodigoSeguridadeCF`, `ConsultaTimbreFC`, `ConsultaRFCE` y excepción obligatoria para reemplazos Serie B. |
 | **05** | 🤝 [**Receptor B2B 24/7 (`ARECF` y `ACECF`)**](docs/05-receptor-b2b-arecf-acecf.md) | Implementación `/fe/...`, compatibilidad `xml`/`XML` + `bearer` + `Accept` XML/JSON + `mensaje`/`mensajes`, motivos `ARECF` (`1`–`4`), `ACECF`, seguridad multi-tenant y opción gestionada. |
@@ -58,7 +58,7 @@ flowchart TB
 | **09** | 🏆 [**Certificación (15 Pasos) y Set de Pruebas**](docs/09-certificacion-15-pasos-y-set-pruebas.md) | Pista Emisor Estándar (25 casos) vs Proveedor Certificado (11 formatos RI), casos críticos (`E41` 100%, `E33 != E34`, `E34 45d`), delegación OFV y checklist pre-Producción. |
 | **10** | 📊 [**Reportes `606`/`607`/`608` y Padrón RNC**](docs/10-reportes-606-607-608-y-padron-rnc.md) | Algoritmo matemático Módulo 11 (RNC) y Luhn Mod 10 (Cédula), reglas anti-duplicados desde buzón B2B en `606`, exclusión de anulados y consulta veloz de padrón. |
 | **11** | 🌉 [**Bypass Geo-IP VPS y Puente IP Dominicana**](docs/11-puente-ip-dominicana-y-arquitectura-cloud.md) | Arquitectura segura para backends Cloud fuera de RD (`.exe` / `.apk` como puente sin exponer el `.p12`), arrendamiento multi-terminal y allowlist anti-SSRF. |
-| **12** | 🚨 [**19 Errores Comunes y Trampas DGII**](docs/12-errores-comunes-y-trampas-dgii.md) | La lista definitiva de fallos reales que rompen integraciones (incluyendo los **3 bugs dentro de los `.xsd` oficiales** de `e-CF 31`, `ACECF` y `RFCE 32`). |
+| **12** | 🚨 [**22 Errores Comunes y Trampas DGII**](docs/12-errores-comunes-y-trampas-dgii.md) | La lista definitiva de fallos reales que rompen integraciones (incluyendo los **3 bugs `.xsd`**, **`checking_certificate_chain`** HTTP 400, TSL INDOTEL y `statusecf`). |
 
 ---
 
@@ -101,7 +101,8 @@ npm run build
 | `npm run validate-xsd -- examples/xml/e31-credito-fiscal.xml` | Valida cualquier XML propio contra el esquema oficial DGII usando `libxml2-wasm`. |
 | `npm run sign-demo` | Genera un cert efímero, firma un `E31` con C14N + RSA-SHA256, valida XSD y muestra su `CodigoSeguridad` + URL QR. |
 | `npm run validate-rnc -- 131000002 00100000009` | Verifica RNC (Módulo 11 DGII) o Cédula (Luhn Mod 10 JCE) al instante. |
-| `npm run probe-dgii` | Verifica conectividad y headers CORS en vivo contra `ecf.dgii.gov.do/testecf`, `fc.dgii.gov.do` y `statusecf.dgii.gov.do`. |
+| `npm run sync-indotel-cas -- --out indotel-cas.pem` | Descarga la **TSL oficial de INDOTEL** (`tsl.xml`), filtra solo CAs vigentes y exporta el bundle PEM listo para OpenSSL/Node/PHP. |
+| `npm run probe-dgii` | Verifica `Semilla` en vivo (`testecf`, `certecf`, `ecf`), headers CORS y `statusecf.dgii.gov.do`. |
 | `npx tsx examples/code/quickstart-sign-and-validate.ts` | Ejecuta el ejemplo TypeScript completo de principio a fin. |
 
 ---

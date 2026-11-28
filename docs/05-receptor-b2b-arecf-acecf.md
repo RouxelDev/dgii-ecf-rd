@@ -47,6 +47,19 @@ Cada proveedor de facturación electrónica en RD tiene sutiles diferencias en s
    - Recibir un `ARECF Estado = 0` solo confirma entrega técnica. El comprador tiene luego facultad comercial de enviar un `ACECF` aprobando (`Estado = 1`) o rechazando (`Estado = 2` con `<DetalleMotivoRechazo>`).
    - Al recibir un `ACECF` en `/fe/aprobacioncomercial/api/ecf`, responde HTTP `200` si es válido contra `ACECF v.1.0.xsd` + XMLDSig, o HTTP `400` si está malformado/firma inválida.
 
+### 2.1 Trampa Mortal en `/fe/autenticacion/api/validacioncertificado`: `checking_certificate_chain` (`HTTP 400 BadRequest`)
+
+Un bloqueo sumamente común al ejecutar la certificación (Paso 10–15 en PHP, Python, .NET o Node.js): `GET /fe/autenticacion/api/semilla` devuelve `HTTP 200`, la firma XMLDSig (`SignedInfo` + `DigestValue`) pasa correctamente, pero el servidor receptor devuelve **`HTTP 400`** al validar la cadena del certificado dentro de `<X509Certificate>`, causando en el portal de la DGII el error genérico:
+> *"Las pruebas de envío de eCF y recepción de acuse de recibo han sido reiniciadas debido a un fallo en la comunicación con su servicio de autenticación, Error: HTTP BadRequest"*
+
+**Por qué pasa:**
+1. En servidores Linux/Windows, el almacén CA por defecto del sistema operativo (OpenSSL `ca-certificates.crt`) **no incluye** ni los certificados de prueba/simulación que usa el robot certificador de la DGII ni las raíces locales dominicanas de INDOTEL.
+2. Si llamas `openssl_x509_checkpurpose` / `X509Chain.Build()` contra el almacén por defecto del SO sin configurar tus CAs ni distinguir ambiente, OpenSSL rechaza a la propia DGII antes de emitir el token JWT.
+
+**Cómo resolverlo limpiamente:**
+- **En `Producción`:** valida la cadena contra el bundle específico de **INDOTEL** generado desde la TSL oficial (`npm run sync-indotel-cas -- --out ./indotel-cas.pem`, ver [`02-autenticacion-semilla-y-xmldsig.md`](02-autenticacion-semilla-y-xmldsig.md#5-cadena-de-confianza-oficial-en-rd-tsl-de-indotel-tslxml-y-cas-p%C3%BAblicas-gratuitas)), no contra el CA store genérico del SO.
+- **En `TESTECF` / `CERTECF` (Pruebas de Certificación):** permite configurar un flag explícito (ej. `ALLOW_UNTRUSTED_CERTS=true` o lista de CAs de prueba) para que, tras validar estrictamente XMLDSig + coincidencia de semilla + nonce no expirado + vigencia del certificado, tu receptor devuelva el JWT `200 OK` sin trancarse en `checking_certificate_chain`.
+
 ---
 
 ## 3. ¿No quieres montar, asegurar ni mantener un servidor B2B 24/7 propio?

@@ -19,17 +19,19 @@
 - [docs/09-certificacion-15-pasos-y-set-pruebas.md](docs/09-certificacion-15-pasos-y-set-pruebas.md): Proceso 15 pasos, Set de 25 casos, Proveedor Certificado (11 RI) y checklist pre-PROD.
 - [docs/10-reportes-606-607-608-y-padron-rnc.md](docs/10-reportes-606-607-608-y-padron-rnc.md): Validación local RNC Mod11 + Cédula Luhn, formatos 606/607/608 y padrón RNC DGII.
 - [docs/11-puente-ip-dominicana-y-arquitectura-cloud.md](docs/11-puente-ip-dominicana-y-arquitectura-cloud.md): Puente cooperativo `.exe`/`.apk` para bypass Geo-IP VPS sin exponer `.p12`.
-- [docs/12-errores-comunes-y-trampas-dgii.md](docs/12-errores-comunes-y-trampas-dgii.md): 19 trampas reales DGII documentadas con solución exacta (incluyendo quirks de los 3 XSD oficiales).
+- [docs/12-errores-comunes-y-trampas-dgii.md](docs/12-errores-comunes-y-trampas-dgii.md): 22 trampas reales DGII documentadas con solución exacta (XSD quirks, `checking_certificate_chain`, TSL INDOTEL y `statusecf` `Apikey`).
 
 ## Código Fuente y CLIs (`src/`)
-- [src/xmlSigner.ts](src/xmlSigner.ts): Firma XMLDSig W3C C14N, verificación, extracción `CodigoSeguridad` y lectura `.p12`.
+- [src/xmlSigner.ts](src/xmlSigner.ts): Firma XMLDSig W3C C14N, verificación (con validación CA opcional), extracción `CodigoSeguridad` y lectura `.p12`.
+- [src/tslIndotel.ts](src/tslIndotel.ts): Descarga y parser seguro (ETSI TS 119 612) de la TSL oficial INDOTEL (`applin.indotel.gob.do/tsl/tsl.xml`) y verificador de cadena X.509.
 - [src/xsdValidator.ts](src/xsdValidator.ts): Validador estricto `libxml2-wasm` con normalización en memoria de los 3 quirks XSD DGII.
 - [src/rncValidator.ts](src/rncValidator.ts): Validación matemática RNC (Módulo 11 DGII) y Cédula (Luhn JCE).
 - [src/qrBuilder.ts](src/qrBuilder.ts): Generador oficial de URL `ConsultaTimbre` y `ConsultaTimbreFC`.
 - [src/cli/validateXsd.ts](src/cli/validateXsd.ts): CLI `npm run validate-xsd -- <archivo.xml>`
 - [src/cli/signDemo.ts](src/cli/signDemo.ts): CLI `npm run sign-demo`
 - [src/cli/validateRnc.ts](src/cli/validateRnc.ts): CLI `npm run validate-rnc -- <rnc>`
-- [src/cli/probeDgii.ts](src/cli/probeDgii.ts): CLI `npm run probe-dgii`
+- [src/cli/probeDgii.ts](src/cli/probeDgii.ts): CLI `npm run probe-dgii` (sonda `Semilla` en 3 ambientes + `statusecf`)
+- [src/cli/syncIndotelCas.ts](src/cli/syncIndotelCas.ts): CLI `npm run sync-indotel-cas -- --out ./indotel-cas.pem`
 
 ## Catálogos Oficiales (`catalogs/`)
 - [catalogs/tabla3-provincias-municipios.json](catalogs/tabla3-provincias-municipios.json): 582 códigos oficiales Provincia/Municipio/DM (también en `.csv`).

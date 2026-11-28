@@ -1,6 +1,6 @@
 {
   "name": "dgii-ecf-rd",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Guía técnica completa, Skill universal para Agentes de IA, 15 esquemas XSD oficiales, catálogos JSON/CSV, 16 XMLs verificados y herramientas CLI para Facturación Electrónica DGII (e-CF v1.0 / Ley 32-23) de República Dominicana.",
   "type": "commonjs",
   "main": "dist/index.js",
@@ -10,7 +10,8 @@
     "validate-xsd": "tsx src/cli/validateXsd.ts",
     "sign-demo": "tsx src/cli/signDemo.ts",
     "validate-rnc": "tsx src/cli/validateRnc.ts",
-    "probe-dgii": "tsx src/cli/probeDgii.ts"
+    "probe-dgii": "tsx src/cli/probeDgii.ts",
+    "sync-indotel-cas": "tsx src/cli/syncIndotelCas.ts"
   },
   "keywords": [
     "dgii",
@@ -27,6 +28,11 @@
     "arecf",
     "acecf",
     "anecf",
+    "indotel",
+    "tsl",
+    "digifirma",
+    "viafirma",
+    "avansi",
     "ley-32-23",
     "decreto-587-24",
     "ai-skill"

@@ -35,3 +35,13 @@ Antes de cambiar tu sistema a `https://ecf.dgii.gov.do/ecf/...`:
 - Verifica que tu RNC aparece publicado y activo en el **Directorio de Emisores Electrónicos** de Producción.
 - Verifica que el endpoint público B2B registrado en el Directorio DGII apunta realmente a tu servidor HTTPS (`.../fe/recepcion/api/ecf`) y responde `<SemillaModel>` válido sin errores de SSL ni certificado vencido.
 - Configura los rangos definitivos `E31..E47` autorizados para Producción en la OFV DGII (nunca mezcles rangos de `CERTECF` con Producción).
+
+---
+
+## 4. Diagnóstico Rápido: *"Fallo en la comunicación con su servicio de autenticación, Error: HTTP BadRequest"*
+
+Si las pruebas automáticas de recepción (`ARECF` / `ACECF` en el portal DGII) fallan con ese mensaje exacto aunque `GET /semilla` y tus primeras pruebas manuales pasen:
+
+1. **Cadena X.509 (`checking_certificate_chain`) contra OpenSSL del sistema:** la causa #1 cuando `GET /semilla` responde `200`, XMLDSig es válido y `POST /validacioncertificado` devuelve `400`. OpenSSL en Linux/PHP/.NET rechaza el certificado de certificación DGII porque no está en `ca-certificates` del SO. Verifica el motivo interno de tu etapa `checking_certificate_chain` y usa [`indotel-cas.pem`](02-autenticacion-semilla-y-xmldsig.md#5-cadena-de-confianza-oficial-en-rd-tsl-de-indotel-tslxml-y-cas-p%C3%BAblicas-gratuitas) en Producción y modo permisivo para CAs de prueba en `CERTECF` ([`05-receptor-b2b-arecf-acecf.md`](05-receptor-b2b-arecf-acecf.md#21-trampa-mortal-en-feautenticacionapivalidacioncertificado-checking_certificate_chain-http-400-badrequest)).
+2. **Multipart `xml` vs `XML` y BOM UTF-8:** asegúrate de aceptar ambos nombres de campo en `multipart/form-data` y limpiar `\uFEFF` antes de `DOMDocument`/`DOMParser`.
+3. **Semilla alterada por re-serialización:** si tu servidor firma con `C14N` sobre DOM mutado o verifica sin preservar `<SemillaModel>`, compara exactamente los bytes canonizados de `<SignedInfo>`.

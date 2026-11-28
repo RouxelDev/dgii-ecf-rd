@@ -2,6 +2,7 @@ import crypto from "crypto";
 import { DOMParser } from "@xmldom/xmldom";
 import forge from "node-forge";
 import { SignedXml } from "xml-crypto";
+import { verifyCertificateChainAgainstCas } from "./tslIndotel";
 
 export const DGII_C14N_URI = "http://www.w3.org/TR/2001/REC-xml-c14n-20010315";
 export const DGII_RSA_SHA256_URI = "http://www.w3.org/2001/04/xmldsig-more#rsa-sha256";
@@ -105,11 +106,16 @@ export function extractCodigoSeguridad(signedXml: string): string {
 }
 
 /**
- * Verifica criptográficamente una firma XMLDSig incrustada contra el certificado X.509 incluido en `<KeyInfo>`.
+ * Verifica criptográficamente una firma XMLDSig incrustada contra el certificado X.509 incluido en `<KeyInfo>`,
+ * y opcionalmente valida que dicho certificado ancle en un bundle de CAs confiables (ej. TSL oficial INDOTEL).
  */
-export function verifyXmlSignature(signedXml: string): { valid: boolean; reason?: string } {
+export function verifyXmlSignature(
+  signedXml: string,
+  options?: { trustedCaPems?: string[]; requireTrustedCa?: boolean }
+): { valid: boolean; reason?: string; signerCertPem?: string } {
   try {
-    const doc = new DOMParser().parseFromString(String(signedXml || "").replace(/^\uFEFF/, "").trim(), "text/xml");
+    const cleaned = String(signedXml || "").replace(/^\uFEFF/, "").trim();
+    const doc = new DOMParser().parseFromString(cleaned, "text/xml");
     const sigNodes = doc.getElementsByTagName("Signature");
     if (!sigNodes || sigNodes.length !== 1) {
       return { valid: false, reason: `Se esperaba exactamente 1 nodo <Signature>, encontrados: ${sigNodes?.length || 0}` };
@@ -122,8 +128,22 @@ export function verifyXmlSignature(signedXml: string): { valid: boolean; reason?
     const certPem = `-----BEGIN CERTIFICATE-----\n${certB64.match(/.{1,64}/g)?.join("\n")}\n-----END CERTIFICATE-----`;
     const sig = new SignedXml({ publicCert: certPem });
     sig.loadSignature(sigNodes[0] as any);
-    const valid = sig.checkSignature(signedXml);
-    return valid ? { valid: true } : { valid: false, reason: "Firma criptográfica XMLDSig inválida." };
+    const valid = sig.checkSignature(cleaned);
+    if (!valid) {
+      return { valid: false, reason: "Firma criptográfica XMLDSig inválida." };
+    }
+
+    const shouldVerifyCa = Boolean(
+      options?.requireTrustedCa || (Array.isArray(options?.trustedCaPems) && options.trustedCaPems.length > 0 && options?.requireTrustedCa !== false)
+    );
+    if (shouldVerifyCa) {
+      const caCheck = verifyCertificateChainAgainstCas(certPem, options?.trustedCaPems || []);
+      if (!caCheck.valid) {
+        return { valid: false, reason: caCheck.reason || "Certificado no emitido por una CA autorizada." };
+      }
+    }
+
+    return { valid: true, signerCertPem: certPem };
   } catch (err: any) {
     return { valid: false, reason: err?.message || String(err) };
   }

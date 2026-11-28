@@ -35,14 +35,20 @@ Sea `{slug}` = `testecf` | `certecf` | `ecf`:
 | Anulación de Rangos (`ANECF`) | `POST` | `https://ecf.dgii.gov.do/{slug}/anulacionrangos/api/Operaciones/AnularRango` |
 | Aprobación Comercial (`ACECF`) | `POST` | `https://ecf.dgii.gov.do/{slug}/aprobacioncomercial/api/AprobacionComercial` |
 
-### Estatus de Servicios DGII (`statusecf.dgii.gov.do`)
+### Estatus de Servicios DGII (`statusecf.dgii.gov.do`) vs Sonda Pública `Semilla`
 
 > [!WARNING]
-> Las consultas a `statusecf.dgii.gov.do` utilizan el header `Authorization: Apikey <tu-api-key>` (cuando DGII asigna clave de monitoreo) y requieren interpretar **tanto** el estado global como las ventanas de mantenimiento activas en hora local RD (`UTC-4`).
+> `statusecf.dgii.gov.do` es una API Swagger protegida: **devuelve `HTTP 401 Unauthorized`** si se llama sin el header `Authorization: Apikey <tu-api-key>`, y requiere interpretar **tanto** el estado global como las ventanas de mantenimiento activas en hora local RD (`UTC-4`).
 
 - `GET https://statusecf.dgii.gov.do/api/EstatusServicios/ObtenerEstatus`
 - `GET https://statusecf.dgii.gov.do/api/EstatusServicios/ObtenerVentanasMantenimiento`
 - `GET https://statusecf.dgii.gov.do/api/EstatusServicios/VerificarEstado?Ambiente={PreCertificacion|Certificacion|Produccion}`
+
+**¿Dónde se obtiene la `Apikey` de `statusecf`?**  
+No existe botón de autogeneración en la Oficina Virtual (OFV). Debe solicitarse por correo a la Gerencia de Facturación Electrónica de la DGII (**`facturacionelectronica@dgii.gov.do`**) indicando RNC, Razón Social y justificación de monitoreo técnico.
+
+**Respaldo público sin API Key (`Semilla`):**  
+Mientras tramitas la `Apikey` (o como sonda de disponibilidad de primer nivel), puedes hacer un `GET` ligero al endpoint público `https://ecf.dgii.gov.do/{slug}/autenticacion/api/Autenticacion/Semilla` en `testecf`, `certecf` y `ecf`: si responde `HTTP 200` con `<SemillaModel><valor>...</valor></SemillaModel>`, el gateway de autenticación de ese ambiente está operativo (ver [`../src/cli/probeDgii.ts`](../src/cli/probeDgii.ts)). No tener `DGII_STATUS_API_KEY` **no bloquea** emitir ni recibir e-CF.
 
 ---
 
